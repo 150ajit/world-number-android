@@ -235,6 +235,18 @@ if (fs.existsSync(verifiedDataDir)) {
 }
 const verifiedSkipTopPriority = new Set(['military_personnel_active', 'defense_budget_usd', 'innovation_index', 'tech_innovation_index']);
 
+// Load latest observed internet users (%) from owid_hist/internet_users.csv
+const owidNetLatest = {};
+const owidNetPath = path.join(scratchDataDir, 'owid_hist', 'internet_users.csv');
+if (fs.existsSync(owidNetPath)) {
+    fs.readFileSync(owidNetPath, 'utf8').split('\n').slice(1).forEach(line => {
+        const cols = line.split(',');
+        const iso = (cols[1] || '').trim();
+        const val = parseFloat(cols[3]);
+        if (iso.length === 3 && !isNaN(val)) owidNetLatest[iso] = +val.toFixed(2);
+    });
+}
+
 countries.forEach(c => {
     const pData = popMap[c.isoCode] || {};
     const lname = c.name.toLowerCase();
@@ -3267,7 +3279,7 @@ function computeCountryIndicatorValue(c, indId) {
         case "co2_per_capita": return co2;
 
         // Health
-        case "healthy_life_expectancy": return c.hale || +(lifeExp * 0.875).toFixed(1);
+        case "healthy_life_expectancy": return null; // Only WHO GHO Member States (via who_hale.json) are reported
         case "mortality_under5": return c.under5Mort;
         case "maternal_mortality_ratio": return c.maternalMort;
         case "ncd_mortality_rate": {
@@ -3322,14 +3334,15 @@ function computeCountryIndicatorValue(c, indId) {
         // Technology
         case "internet_users_pct": {
             const ituNet = {
-                ARE: 100.0, BHR: 100.0, QAT: 100.0, ISL: 99.9, KWT: 99.7, SAU: 99.7, NOR: 99.5,
-                LUX: 99.0, DNK: 98.9, CHE: 98.4, GBR: 97.8, KOR: 97.6, SWE: 96.7, NLD: 96.5,
-                SGP: 96.0, HKG: 95.6, IRL: 95.6, ESP: 95.4, AUS: 95.0, DEU: 94.5, CAN: 94.3,
-                FIN: 94.0, USA: 93.1, FRA: 92.8, JPN: 92.4, ITA: 87.0, BRA: 84.2, CHN: 77.5,
-                IDN: 69.2, IND: 52.4, NGA: 39.2, PAK: 27.4
+                ARE: 100.0, BHR: 100.0, SAU: 100.0, DNK: 99.77, KWT: 99.75, MCO: 99.0, NOR: 99.0,
+                LUX: 98.76, LIE: 98.3, ISL: 98.2, QAT: 98.1, GBR: 97.8, KOR: 97.6, CHE: 97.34,
+                NLD: 97.01, SWE: 96.7, SGP: 96.0, HKG: 95.6, IRL: 95.6, ESP: 95.4, AUS: 95.0,
+                DEU: 94.5, CAN: 94.3, FIN: 94.0, USA: 93.1, FRA: 92.8, JPN: 92.4, ITA: 87.0,
+                BRA: 84.2, CHN: 77.5, IDN: 69.2, IND: 52.4, NGA: 39.2, PAK: 27.4
             };
             if (ituNet[c.iso] !== undefined) return ituNet[c.iso];
-            return +(Math.max(12.0, Math.min(96.0, hdi * 105.0 - 6.0))).toFixed(1);
+            if (owidNetLatest[c.iso] !== undefined) return owidNetLatest[c.iso];
+            return +(Math.max(12.0, Math.min(95.0, hdi * 102.0 - 6.0))).toFixed(1);
         }
         case "mobile_subscriptions": {
             const ituMob = {
@@ -4127,7 +4140,8 @@ Object.keys(categoryFiles).forEach(catId => {
     countries.forEach(c => {
         const metrics = {};
         catIndicators.forEach(ind => {
-            metrics[ind.indicatorId] = computeCountryIndicatorValue(c, ind.indicatorId);
+            const val = computeCountryIndicatorValue(c, ind.indicatorId);
+            if (val !== null && val !== undefined) metrics[ind.indicatorId] = val;
         });
         countriesData[c.isoCode] = metrics;
     });
@@ -4160,13 +4174,16 @@ Object.keys(categoryFiles).forEach(catId => {
     // Collect values for DefaultIndicatorValues.kt
     countries.forEach(c => {
         catIndicators.forEach(ind => {
-            allIndicatorValuesForKotlin.push({
-                isoCode: c.isoCode,
-                indicatorId: ind.indicatorId,
-                categoryId: catId,
-                year: 2024,
-                value: countriesData[c.isoCode][ind.indicatorId]
-            });
+            const v = countriesData[c.isoCode][ind.indicatorId];
+            if (v !== undefined && v !== null) {
+                allIndicatorValuesForKotlin.push({
+                    isoCode: c.isoCode,
+                    indicatorId: ind.indicatorId,
+                    categoryId: catId,
+                    year: 2024,
+                    value: v
+                });
+            }
         });
     });
 
