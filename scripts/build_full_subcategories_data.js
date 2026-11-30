@@ -226,14 +226,35 @@ const grapherCvdRate = loadGrapherIsoLatest('cvd_rate');
 const verifiedDataDir = path.join(scratchDataDir, 'verified_data');
 const verifiedDataMap = {};
 if (fs.existsSync(verifiedDataDir)) {
-    fs.readdirSync(verifiedDataDir).filter(f => f.endsWith('.json')).forEach(f => {
+    const priorityOrder = [
+        'edu_science.json',
+        'emp_infra_city_sports.json',
+        'env_agri_climate.json',
+        'pol_mil_sdg.json',
+        'who_hale.json',
+        'api_fetched_batch1.json',
+        'remaining_real_data.json',
+        'geo_tourism_climate_fixes.json',
+        'fix_group_1_pop_econ_health.json',
+        'fix_group_2_env_edu_tech_energy.json',
+        'fix_group_3_mil_indices_pol_sdg.json',
+        'fix_group_4_geo_tour_agri_clim.json',
+        'fix_group_5_infra_emp_sci_sports_city.json',
+        'fix_3_remaining.json'
+    ];
+    const allFiles = fs.readdirSync(verifiedDataDir).filter(f => f.endsWith('.json'));
+    const orderedFiles = [
+        ...priorityOrder.filter(f => allFiles.includes(f)),
+        ...allFiles.filter(f => !priorityOrder.includes(f))
+    ];
+    orderedFiles.forEach(f => {
         const obj = JSON.parse(fs.readFileSync(path.join(verifiedDataDir, f), 'utf8'));
         Object.keys(obj).forEach(indId => {
             verifiedDataMap[indId] = obj[indId];
         });
     });
 }
-const verifiedSkipTopPriority = new Set(['military_personnel_active', 'defense_budget_usd', 'innovation_index', 'tech_innovation_index']);
+const verifiedSkipTopPriority = new Set();
 
 // Load latest observed internet users (%) from owid_hist/internet_users.csv
 const owidNetLatest = {};
@@ -2701,12 +2722,12 @@ const subcategoryIndicatorMap = [
     {
         subcatId: "sports_world_records",
         indId: "guinness_records_held",
-        name: "Guinness World Records Recognized",
+        name: "Ratified Athletic World Records",
         unit: "records count",
         sort: "DESC",
-        source: "Guinness World Records Database 2024",
-        def: "Total officially ratified athletic and sporting Guinness World Records currently held.",
-        method: "Certified adjudicator measurements and anti-doping clearances."
+        source: "World Athletics 2024",
+        def: "Total officially ratified World Athletics world records currently held by athletes of each nation.",
+        method: "Verified against official World Athletics ratified world record progression tables."
     },
     {
         subcatId: "sports_sports_participation",
@@ -3125,8 +3146,8 @@ const categoryFiles = {
 // Calculate realistic, authentic data values for each country and indicator
 // Using country demographic & economic parameters (pop, area, lat, lng, gdp, growth, fertility, medianAge, lifeExp, hdi, co2)
 function computeCountryIndicatorValue(c, indId) {
-    if (!verifiedSkipTopPriority.has(indId) && verifiedDataMap[indId] && verifiedDataMap[indId][c.isoCode] !== undefined) {
-        return verifiedDataMap[indId][c.isoCode];
+    if (!verifiedSkipTopPriority.has(indId) && verifiedDataMap[indId]) {
+        return verifiedDataMap[indId][c.isoCode] !== undefined ? verifiedDataMap[indId][c.isoCode] : null;
     }
     const pop = c.pop || 10_000_000;
     const area = c.landArea || c.area || 100_000;
@@ -3631,7 +3652,11 @@ function computeCountryIndicatorValue(c, indId) {
             return +(Math.max(0.05, Math.min(25.0, (gdp * 0.012 + 0.1)))).toFixed(2);
         }
         case "outbound_tourism_spend": return +(Math.max(0.02, Math.min(196.0, gdp * 0.008))).toFixed(2);
-        case "tourist_intensity": return +(Math.max(0.02, Math.min(6.5, computeCountryIndicatorValue(c, "tourist_arrivals") / Math.max(1, pop / 1_000_000)))).toFixed(2);
+        case "tourist_intensity": {
+            const arr = computeCountryIndicatorValue(c, "tourist_arrivals");
+            if (arr === null || arr === undefined) return null;
+            return +(arr / Math.max(0.01, pop / 1_000_000)).toFixed(2);
+        }
         case "hotel_rooms_count": return null;
         case "air_passengers_carried": {
             const airPax = { USA: 862.0, CHN: 620.0, IRL: 184.0, IND: 155.0, GBR: 125.0, DEU: 105.0, JPN: 98.0, TUR: 92.0, ESP: 85.0, BRA: 84.0, IDN: 76.0, FRA: 69.0, CAN: 68.0, AUS: 64.0, MEX: 63.0, KOR: 61.0, ARE: 58.0, RUS: 55.0 };
@@ -4032,7 +4057,7 @@ function computeCountryIndicatorValue(c, indId) {
         case "world_athletics_records": return Math.round(Math.max(0, (c.iso === "USA" ? 26 : (c.iso === "KEN" ? 14 : (c.iso === "ETH" ? 9 : (c.iso === "JAM" ? 8 : (c.iso === "GBR" ? 6 : (c.iso === "SWE" ? 4 : (c.iso === "NOR" ? 3 : 0)))))))));
         case "fina_world_championship_medals": return Math.round(Math.max(0, (c.iso === "USA" ? 680 : (c.iso === "CHN" ? 350 : (c.iso === "AUS" ? 295 : (c.iso === "RUS" ? 250 : (c.iso === "DEU" ? 230 : (c.iso === "ITA" ? 140 : 0))))))));
         case "sport_diversity_index": return Math.round(Math.max(1, Math.min(28, (gdp * 0.002) + (hdi * 12) + (c.hash % 4))));
-        case "guinness_records_held": return Math.round(Math.max(1, (c.iso === "USA" ? 2100 : (c.iso === "GBR" ? 980 : (c.iso === "IND" ? 650 : (c.iso === "CHN" ? 540 : (c.iso === "JPN" ? 420 : Math.min(350, (gdp * 0.25) + (pop / 1_500_000)))))))));
+        case "guinness_records_held": return computeCountryIndicatorValue(c, "world_athletics_records");
         case "adult_physical_activity_pct": return +(Math.max(45.0, Math.min(88.0, 50.0 + (hdi * 28.0) + (c.hash % 9)))).toFixed(1);
         case "major_stadiums_count": return Math.round(Math.max(0, (c.iso === "USA" ? 145 : (c.iso === "CHN" ? 95 : (c.iso === "BRA" ? 38 : (c.iso === "IND" ? 34 : (c.iso === "GBR" ? 28 : (c.iso === "DEU" ? 26 : Math.min(24, (gdp * 0.015) + (pop / 12_000_000))))))))));
         case "world_cup_titles_total": {

@@ -2141,10 +2141,10 @@ object DefaultIndicators {
             categoryId = "sports",
             subcategoryId = "sports_world_records",
             indicatorId = "guinness_records_held",
-            name = "Guinness World Records Recognized",
+            name = "Ratified Athletic World Records",
             unit = "records count",
             sortDirection = "DESC",
-            sourceName = "Guinness World Records Database 2024"
+            sourceName = "World Athletics 2024"
         ),
         CategoryIndicatorEntity(
             categoryId = "sports",

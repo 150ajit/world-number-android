@@ -252,7 +252,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 | 235 | `undefined` | Athletics | **World Athletics Records Held** | `world_athletics_records` | active records | DESC | World Athletics Official Records 2024 |
 | 236 | `undefined` | Swimming | **World Aquatics Championship Medals** | `fina_world_championship_medals` | medals all-time | DESC | World Aquatics (FINA 2024) |
 | 237 | `undefined` | Other Sports | **Olympic Sports Diversity Index** | `sport_diversity_index` | sports with medalists | DESC | IOC / Association of Summer Olympic IFs |
-| 238 | `undefined` | World Records | **Guinness World Records Recognized** | `guinness_records_held` | records count | DESC | Guinness World Records Database 2024 |
+| 238 | `undefined` | World Records | **Ratified Athletic World Records** | `guinness_records_held` | records count | DESC | World Athletics 2024 |
 | 239 | `undefined` | Sports Participation | **Adult Physical Activity Compliance** | `adult_physical_activity_pct` | % of adults | DESC | WHO Physical Activity Guidelines 2024 |
 | 240 | `undefined` | Stadiums | **Major Stadiums (>30k Capacity)** | `major_stadiums_count` | stadiums count | DESC | World Stadiums Database / FIFA Venue Registries |
 | 241 | `undefined` | Historical Champions | **Senior World Cup Championship Titles** | `world_cup_titles_total` | titles (Football, Cricket, Rugby) | DESC | FIFA / ICC / World Rugby Official Records |
@@ -2189,13 +2189,13 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Official Definition:** Number of distinct Olympic disciplines in which the national Olympic committee has won at least one medal.
 - **Measurement Methodology:** Cross-disciplinary medal verification across all IOC-sanctioned Olympic sports.
 
-### 238. Guinness World Records Recognized (`guinness_records_held`)
+### 238. Ratified Athletic World Records (`guinness_records_held`)
 - **Subcategory:** World Records (`sports_world_records`)
 - **Category:** `undefined`
 - **Unit:** `records count` (Sort: `DESC`)
-- **Authoritative Source:** Guinness World Records Database 2024
-- **Official Definition:** Total officially ratified athletic and sporting Guinness World Records currently held.
-- **Measurement Methodology:** Certified adjudicator measurements and anti-doping clearances.
+- **Authoritative Source:** World Athletics 2024
+- **Official Definition:** Total officially ratified World Athletics world records currently held by athletes of each nation.
+- **Measurement Methodology:** Verified against official World Athletics ratified world record progression tables.
 
 ### 239. Adult Physical Activity Compliance (`adult_physical_activity_pct`)
 - **Subcategory:** Sports Participation (`sports_sports_participation`)
