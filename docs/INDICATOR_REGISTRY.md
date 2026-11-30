@@ -114,89 +114,89 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 | 97 | `undefined` | Environmental Performance | **Environmental Performance Index (EPI)** | `epi_score` | score (0-100) | DESC | Yale Center for Environmental Law & Policy 2024 |
 | 98 | `undefined` | Competitiveness | **World Competitiveness Ranking** | `global_competitiveness_idx` | score (0-100) | DESC | IMD World Competitiveness Center 2024 |
 | 99 | `undefined` | Countries and Territories | **Total Sovereign Land Area** | `land_area` | km² | DESC | UN Statistics Division / CIA Factbook |
-| 100 | `undefined` | geo_capitals | **Capital City Population** | `capital_population` | residents | DESC | UN DESA Urban Prospects 2024 |
-| 101 | `undefined` | geo_land_area | **Total Land Area (Sq Miles)** | `land_area_sqmi` | sq miles | DESC | UN Statistics Division |
-| 102 | `undefined` | geo_water_area | **Inland Water Area Share** | `water_area_pct` | % surface area | DESC | FAO / CIA World Factbook |
-| 103 | `undefined` | geo_coastlines | **Coastline Length** | `coastline_length` | km | DESC | World Vector Shoreline / CIA Factbook |
+| 100 | `undefined` | Continents and Regions | **Capital City Population** | `capital_population` | residents | DESC | UN DESA Urban Prospects 2024 |
+| 101 | `undefined` | Country Area | **Total Land Area (Sq Miles)** | `land_area_sqmi` | sq miles | DESC | UN Statistics Division |
+| 102 | `undefined` | Coordinates | **Inland Water Area Share** | `water_area_pct` | % surface area | DESC | FAO / CIA World Factbook |
+| 103 | `undefined` | Time Zones | **Coastline Length** | `coastline_length` | km | DESC | World Vector Shoreline / CIA Factbook |
 | 104 | `undefined` | Borders | **Total Land Boundary Length** | `land_border_length` | km | DESC | International Boundary Research Unit / CIA |
 | 105 | `undefined` | Mountains | **Highest Elevation Point** | `highest_elevation_m` | meters | DESC | USGS / National Geodetic Surveys |
 | 106 | `undefined` | Rivers | **Longest National River Length** | `longest_river_km` | km | DESC | HydroSHEDS / UN Environment |
 | 107 | `undefined` | Lakes | **Largest Inland Lake Surface Area** | `largest_lake_area` | km² | DESC | Global Lakes and Wetlands Database (GLWD) |
 | 108 | `undefined` | Islands | **Recognized Island Count** | `island_count` | islands count | DESC | National Hydrographic Services / UN Environment |
 | 109 | `undefined` | Deserts | **Arid and Hyper-Arid Land Share** | `arid_land_pct` | % total land | DESC | UNCCD / FAO World Soil Resources |
-| 110 | `undefined` | geo_forest_geography | **Total Forested Land Area** | `forest_area_total_km2` | km² | DESC | FAO Global Forest Resources Assessment 2024 |
+| 110 | `undefined` | Natural Wonders | **Total Forested Land Area** | `forest_area_total_km2` | km² | DESC | FAO Global Forest Resources Assessment 2024 |
 | 111 | `undefined` | Oceans and Seas | **Exclusive Economic Zone (EEZ) Area** | `exclusive_economic_zone` | km² | DESC | Flanders Marine Institute / UNCLOS |
-| 112 | `undefined` | geo_geographic_extremes | **Mean Terrain Elevation** | `mean_elevation_m` | meters | DESC | NOAA NCEI ETOPO Global Relief Model |
-| 113 | `undefined` | tour_international_arrivals | **International Tourist Arrivals** | `tourist_arrivals` | Million tourists | DESC | UN Tourism (UNWTO World Tourism Barometer 2024) |
-| 114 | `undefined` | tour_tourism_receipts | **International Tourism Receipts** | `tourism_receipts` | Billion USD | DESC | UN Tourism / World Bank 2024 |
-| 115 | `undefined` | tour_outbound_tourism | **Outbound International Tourism Spending** | `outbound_tourism_spend` | Billion USD | DESC | UN Tourism (UNWTO 2024) |
-| 116 | `undefined` | tour_popular_destinations | **Tourism Intensity Ratio** | `tourist_intensity` | arrivals / resident | DESC | UN Tourism / World Bank |
-| 117 | `undefined` | Hotels and Accommodation | **Commercial Hotel Bed-Places** | `hotel_rooms_count` | thousand rooms | DESC | UN Tourism / STR Global |
-| 118 | `undefined` | tour_airlines_airports | **Air Transport Passengers Carried** | `air_passengers_carried` | Million passengers | DESC | ICAO / World Bank 2024 |
-| 119 | `undefined` | tour_heritage_sites | **UNESCO World Heritage Properties** | `unesco_world_heritage` | sites count | DESC | UNESCO World Heritage Centre 2024 |
-| 120 | `undefined` | tour_nature_tourism | **Designated Biosphere & Ecotourism Reserves** | `ecotourism_sites_count` | reserves count | DESC | UNESCO MAB Programme / UNEP |
-| 121 | `undefined` | tour_cultural_tourism | **Annual Museum & Heritage Attendances** | `museum_visits_annual` | Million visits | DESC | UNESCO / International Council of Museums (ICOM) |
+| 112 | `undefined` | Earth Structure | **Mean Terrain Elevation** | `mean_elevation_m` | meters | DESC | NOAA NCEI ETOPO Global Relief Model |
+| 113 | `undefined` | Tourist Arrivals | **International Tourist Arrivals** | `tourist_arrivals` | Million tourists | DESC | UN Tourism (UNWTO World Tourism Barometer 2024) |
+| 114 | `undefined` | Tourism Revenue | **International Tourism Receipts** | `tourism_receipts` | Billion USD | DESC | UN Tourism / World Bank 2024 |
+| 115 | `undefined` | Cruise Tourism | **Cruise Ship Passengers** | `cruise_passengers` | thousand passengers | DESC | UN Tourism (UNWTO 2024) |
+| 116 | `undefined` | Most Visited Countries | **Tourism Intensity Ratio** | `tourist_intensity` | arrivals / resident | DESC | UN Tourism / World Bank |
+| 117 | `undefined` | Hotels and Accommodation | **Commercial Hotel Rooms** | `hotel_rooms_count` | thousand rooms | DESC | UN Tourism / STR Global |
+| 118 | `undefined` | Airports | **Air Transport Passengers Carried** | `air_passengers_carried` | Million passengers | DESC | ICAO / World Bank 2024 |
+| 119 | `undefined` | UNESCO Heritage Sites | **UNESCO World Heritage Properties** | `unesco_world_heritage` | sites count | DESC | UNESCO World Heritage Centre 2024 |
+| 120 | `undefined` | Natural Destinations | **Designated Biosphere & Ecotourism Reserves** | `ecotourism_sites_count` | reserves count | DESC | UNESCO MAB Programme / UNEP |
+| 121 | `undefined` | Popular Cities | **Annual Museum & Heritage Attendances** | `museum_visits_annual` | Million visits | DESC | UNESCO / International Council of Museums (ICOM) |
 | 122 | `undefined` | Tourism Economy | **Travel & Tourism GDP Contribution** | `tourism_gdp_share_pct` | % of GDP | DESC | World Travel & Tourism Council (WTTC 2024) |
-| 123 | `undefined` | tour_travel_competitiveness | **Travel & Tourism Development Index** | `travel_tourism_dev_idx` | score (1-7) | DESC | World Economic Forum (WEF TTDI 2024) |
-| 124 | `undefined` | tour_visa_travel | **Visa-Free Destinations Accessible** | `visa_free_access_destinations` | destinations | DESC | Henley & Partners / IATA 2024 |
+| 123 | `undefined` | Travel Costs | **Travel & Tourism Development Index** | `travel_tourism_dev_idx` | score (1-7) | DESC | World Economic Forum (WEF TTDI 2024) |
+| 124 | `undefined` | Visa Access | **Visa-Free Destinations Accessible** | `visa_free_access_destinations` | destinations | DESC | Henley & Partners / IATA 2024 |
 | 125 | `undefined` | Energy Production | **Total Primary Energy Production** | `total_energy_production_twh` | TWh | DESC | IEA World Energy Outlook 2024 |
 | 126 | `undefined` | Energy Consumption | **Electric Power Consumption Per Capita** | `energy_consumption_pc` | kWh / capita | DESC | IEA World Energy Balances 2024 |
-| 127 | `undefined` | energy_electricity_gen | **Gross Electricity Generation** | `electricity_generation` | TWh | DESC | Ember / IEA 2024 |
+| 127 | `undefined` | Electricity Generation | **Gross Electricity Generation** | `electricity_generation` | TWh | DESC | Ember / IEA 2024 |
 | 128 | `undefined` | Renewable Energy | **Renewable Energy Share in Power** | `renewable_energy_share` | % of electricity | DESC | Ember Global Electricity Review 2024 |
 | 129 | `undefined` | Solar Energy | **Solar Power Generation** | `solar_generation_twh` | TWh | DESC | Ember Global Electricity Review 2024 |
 | 130 | `undefined` | Wind Energy | **Wind Energy Generation** | `wind_generation_twh` | TWh | DESC | Ember / Global Wind Energy Council 2024 |
-| 131 | `undefined` | energy_hydro | **Hydroelectric Generation** | `hydro_generation_twh` | TWh | DESC | IEA / International Hydropower Association 2024 |
+| 131 | `undefined` | Hydropower | **Hydroelectric Generation** | `hydro_generation_twh` | TWh | DESC | IEA / International Hydropower Association 2024 |
 | 132 | `undefined` | Nuclear Energy | **Nuclear Power Generation** | `nuclear_generation_twh` | TWh | DESC | IAEA Power Reactor Information System (PRIS 2024) |
 | 133 | `undefined` | Coal | **Coal Share in Electricity** | `coal_share_electricity` | % of power | ASC | Ember Global Electricity Review 2024 |
 | 134 | `undefined` | Oil | **Crude Oil Production** | `oil_production_bpd` | thousand barrels/day | DESC | IEA / OPEC Monthly Oil Market 2024 |
 | 135 | `undefined` | Natural Gas | **Natural Gas Production** | `gas_production_bcm` | Billion m³ / year | DESC | IEA / Cedigaz 2024 |
-| 136 | `undefined` | energy_access | **Electricity Access Rate** | `electricity_access_pct` | % of population | DESC | World Bank Tracking SDG 7 2024 |
-| 137 | `undefined` | energy_efficiency | **Energy Intensity of Economy** | `energy_intensity_level` | MJ / $2017 PPP GDP | ASC | IEA / World Bank 2024 |
-| 138 | `undefined` | energy_grid | **Low-Carbon Clean Power Share** | `clean_power_share` | % of total power | DESC | Ember Global Electricity Review 2024 |
-| 139 | `undefined` | energy_transition | **Energy Transition Index (ETI)** | `energy_transition_index` | score (0-100) | DESC | World Economic Forum (WEF ETI 2024) |
+| 136 | `undefined` | Electricity Access | **Electricity Access Rate** | `electricity_access_pct` | % of population | DESC | World Bank Tracking SDG 7 2024 |
+| 137 | `undefined` | Energy Efficiency | **Energy Intensity of Economy** | `energy_intensity_level` | MJ / $2017 PPP GDP | ASC | IEA / World Bank 2024 |
+| 138 | `undefined` | Electricity Prices | **Low-Carbon Clean Power Share** | `clean_power_share` | % of total power | DESC | Ember Global Electricity Review 2024 |
+| 139 | `undefined` | Energy Trade | **Energy Transition Index (ETI)** | `energy_transition_index` | score (0-100) | DESC | World Economic Forum (WEF ETI 2024) |
 | 140 | `undefined` | Crop Production | **Crop Production Index** | `crop_production_index` | index (2014-16=100) | DESC | FAO FAOSTAT 2024 |
-| 141 | `undefined` | agri_cereals | **Cereal Yield** | `cereal_yield` | kg / hectare | DESC | FAO / World Bank 2024 |
+| 141 | `undefined` | Food Production | **Cereal Yield** | `cereal_yield` | kg / hectare | DESC | FAO / World Bank 2024 |
 | 142 | `undefined` | Livestock | **Livestock Production Index** | `livestock_production_idx` | index (2014-16=100) | DESC | FAO FAOSTAT 2024 |
 | 143 | `undefined` | Fisheries | **Total Fisheries & Aquaculture Output** | `fisheries_production_tons` | thousand tonnes | DESC | FAO SOFIA 2024 |
 | 144 | `undefined` | Agricultural Land | **Agricultural Land Share** | `agricultural_land_pct` | % of land area | DESC | FAO FAOSTAT 2024 |
 | 145 | `undefined` | Irrigation | **Agricultural Land Equipped for Irrigation** | `irrigated_land_pct` | % of agricultural area | DESC | FAO AQUASTAT 2024 |
-| 146 | `undefined` | agri_organic | **Certified Organic Farmland Share** | `organic_share_pct` | % of agricultural land | DESC | FiBL / IFOAM Organics International 2024 |
+| 146 | `undefined` | Organic Farming | **Certified Organic Farmland Share** | `organic_share_pct` | % of agricultural land | DESC | FiBL / IFOAM Organics International 2024 |
 | 147 | `undefined` | Food Security | **Undernourishment Prevalence** | `prevalence_undernourish` | % of population | ASC | FAO / WFP / IFAD SOFI 2024 |
 | 148 | `undefined` | Food Prices | **Food Consumer Price Inflation** | `food_price_inflation` | % annual | ASC | FAO Food Price Index / World Bank |
-| 149 | `undefined` | agri_fertilizers | **Fertilizer Consumption Rate** | `fertilizer_consumption` | kg / ha arable land | DESC | FAO FAOSTAT 2024 |
-| 150 | `undefined` | agri_pesticides | **Pesticide Application Rate** | `pesticide_use_per_ha` | kg / hectare | ASC | FAO FAOSTAT 2024 |
-| 151 | `undefined` | agri_machinery | **Agricultural Mechanization Density** | `tractors_per_100sqkm` | tractors / 100 km² arable | DESC | FAO FAOSTAT |
-| 152 | `undefined` | agri_trade | **Agricultural Product Exports** | `agri_exports_usd` | Billion USD | DESC | WTO / FAOSTAT 2024 |
-| 153 | `undefined` | agri_food_waste | **Household Food Waste Per Capita** | `food_waste_per_capita` | kg / person / year | ASC | UNEP Food Waste Index 2024 |
-| 154 | `undefined` | pol_govt_systems | **Electoral Democracy Rating** | `democracy_score` | score (0-10) | DESC | EIU Democracy Index 2024 |
-| 155 | `undefined` | pol_heads_state | **Political Stability & Absence of Violence** | `political_stability_idx` | score (-2.5 to 2.5) | DESC | World Bank Worldwide Governance Indicators (WGI 2024) |
+| 149 | `undefined` | Fertilisers | **Fertilizer Consumption Rate** | `fertilizer_consumption` | kg / ha arable land | DESC | FAO FAOSTAT 2024 |
+| 150 | `undefined` | Farm Productivity | **Pesticide Application Rate** | `pesticide_use_per_ha` | kg / hectare | ASC | FAO FAOSTAT 2024 |
+| 151 | `undefined` | Agricultural Employment | **Agricultural Mechanization Density** | `tractors_per_100sqkm` | tractors / 100 km² arable | DESC | FAO FAOSTAT |
+| 152 | `undefined` | Agricultural Exports | **Agricultural Product Exports** | `agri_exports_usd` | Billion USD | DESC | WTO / FAOSTAT 2024 |
+| 153 | `undefined` | Food Loss and Waste | **Household Food Waste Per Capita** | `food_waste_per_capita` | kg / person / year | ASC | UNEP Food Waste Index 2024 |
+| 154 | `undefined` | Political Systems | **Electoral Democracy Rating** | `democracy_score` | score (0-10) | DESC | EIU Democracy Index 2024 |
+| 155 | `undefined` | Heads of State | **Political Stability & Absence of Violence** | `political_stability_idx` | score (-2.5 to 2.5) | DESC | World Bank Worldwide Governance Indicators (WGI 2024) |
 | 156 | `undefined` | Parliaments | **Women in National Parliament** | `women_in_parliament` | % of seats | DESC | Inter-Parliamentary Union (IPU Parline 2024) |
 | 157 | `undefined` | Elections | **Voter Turnout Rate** | `voter_turnout` | % registered voters | DESC | International IDEA / IPU |
 | 158 | `undefined` | Political Parties | **Party Institutionalization Index** | `party_institutionalization` | score (0-1) | DESC | V-Dem Institute 2024 |
-| 159 | `undefined` | pol_constitutions | **Current Constitution Lifespan** | `constitutional_age_years` | years in effect | DESC | Comparative Constitutions Project (CCP) |
-| 160 | `undefined` | pol_democracy_indices | **Democracy Index Score** | `pol_democracy_score` | score (0-10) | DESC | Economist Intelligence Unit (EIU 2024) |
+| 159 | `undefined` | Government Structure | **Current Constitution Lifespan** | `constitutional_age_years` | years in effect | DESC | Comparative Constitutions Project (CCP) |
+| 160 | `undefined` | Heads of Government | **Democracy Index Score** | `pol_democracy_score` | score (0-10) | DESC | Economist Intelligence Unit (EIU 2024) |
 | 161 | `undefined` | Governance | **Government Effectiveness Index** | `govt_effectiveness_idx` | score (-2.5 to 2.5) | DESC | World Bank WGI 2024 |
 | 162 | `undefined` | Corruption | **Corruption Perceptions Index** | `pol_corruption_index` | score (0-100) | DESC | Transparency International 2024 |
-| 163 | `undefined` | pol_human_rights | **Physical Integrity Rights Score** | `human_rights_score` | score (0-1) | DESC | Human Rights Protection Scores / V-Dem |
-| 164 | `undefined` | pol_civil_liberties | **Civil Liberties Index** | `civil_liberties_score` | score (0-60) | DESC | Freedom House (Freedom in the World 2024) |
-| 165 | `undefined` | pol_intl_organizations | **Multilateral UN Treaties Ratified** | `un_treaties_ratified` | treaties count | DESC | United Nations Treaty Collection (UNTC 2024) |
-| 166 | `undefined` | pol_diplomacy | **Global Diplomatic Network Size** | `diplomatic_missions_abroad` | missions count | DESC | Lowy Institute Global Diplomacy Index 2024 |
-| 167 | `undefined` | pol_conflicts_peace | **Global Peace Index Score** | `pol_peace_index` | score (1-5) | ASC | Institute for Economics & Peace (IEP 2024) |
+| 163 | `undefined` | Women in Government | **Physical Integrity Rights Score** | `human_rights_score` | score (0-1) | DESC | Human Rights Protection Scores / V-Dem |
+| 164 | `undefined` | Public Services | **Civil Liberties Index** | `civil_liberties_score` | score (0-60) | DESC | Freedom House (Freedom in the World 2024) |
+| 165 | `undefined` | International Memberships | **Multilateral UN Treaties Ratified** | `un_treaties_ratified` | treaties count | DESC | United Nations Treaty Collection (UNTC 2024) |
+| 166 | `undefined` | Administrative Divisions | **Global Diplomatic Network Size** | `diplomatic_missions_abroad` | missions count | DESC | Lowy Institute Global Diplomacy Index 2024 |
+| 167 | `undefined` | Treaties and Agreements | **Global Peace Index Score** | `pol_peace_index` | score (1-5) | ASC | Institute for Economics & Peace (IEP 2024) |
 | 168 | `undefined` | Roads | **Road Network Density** | `road_density_km` | km / 100 km² land | DESC | International Road Federation (IRF) / World Bank |
 | 169 | `undefined` | Railways | **Operating Railway Network Length** | `rail_network_km` | km | DESC | International Union of Railways (UIC 2024) |
 | 170 | `undefined` | Airports | **Airports with Paved Runways** | `airports_count` | airports count | DESC | ICAO / CIA World Factbook 2024 |
-| 171 | `undefined` | infra_ports | **Container Port Throughput** | `port_traffic_teu` | Million TEU | DESC | World Bank / AAPA 2024 |
+| 171 | `undefined` | Seaports | **Container Port Throughput** | `port_traffic_teu` | Million TEU | DESC | World Bank / AAPA 2024 |
 | 172 | `undefined` | Bridges and Tunnels | **Longest Bridge Span** | `longest_bridge_meters` | meters | DESC | International Bridge Engineering Registry |
-| 173 | `undefined` | infra_dams | **Registered Large Dams** | `large_dams_count` | dams count | DESC | International Commission on Large Dams (ICOLD) |
-| 174 | `undefined` | infra_electricity_grid | **Electrification Rate** | `power_grid_reliability` | % population | DESC | World Bank SE4ALL 2024 |
-| 175 | `undefined` | infra_telecom_infra | **Mobile Base Station Density** | `mobile_cell_towers` | towers / 10k people | DESC | ITU / GSMA Intelligence 2024 |
+| 173 | `undefined` | Highways | **Registered Large Dams** | `large_dams_count` | dams count | DESC | International Commission on Large Dams (ICOLD) |
+| 174 | `undefined` | Electricity Infrastructure | **Electrification Rate** | `power_grid_reliability` | % population | DESC | World Bank SE4ALL 2024 |
+| 175 | `undefined` | Public Transport | **Mobile Base Station Density** | `mobile_cell_towers` | towers / 10k people | DESC | ITU / GSMA Intelligence 2024 |
 | 176 | `undefined` | Water Infrastructure | **Piped Water Infrastructure Access** | `piped_water_coverage` | % population | DESC | WHO / UNICEF JMP 2024 |
 | 177 | `undefined` | Internet Infrastructure | **Fixed Broadband Infrastructure** | `fixed_broadband_infra` | subscriptions/100 people | DESC | ITU 2024 |
 | 178 | `undefined` | Logistics | **Logistics Performance Index (LPI)** | `logistics_performance_idx` | score (1-5) | DESC | World Bank Logistics Performance Index 2024 |
 | 179 | `undefined` | Urban Infrastructure | **Urban Agglomeration Index** | `urban_infrastructure_index` | % of total | DESC | UN-Habitat World Cities Report 2024 |
 | 180 | `undefined` | Construction | **Construction Sector GDP Contribution** | `construction_gdp_share` | % of GDP | DESC | World Bank / ILO 2024 |
 | 181 | `undefined` | Housing | **Housing Overcrowding Rate** | `housing_overcrowding_pct` | % households | ASC | OECD Affordable Housing Database / UN-Habitat |
-| 182 | `undefined` | infra_transport_infra | **Transport Infrastructure Investment** | `transport_infrastructure_inv` | % of GDP | DESC | OECD International Transport Forum (ITF 2024) |
+| 182 | `undefined` | High-Speed Rail | **Transport Infrastructure Investment** | `transport_infrastructure_inv` | % of GDP | DESC | OECD International Transport Forum (ITF 2024) |
 | 183 | `undefined` | Temperature | **Mean Annual Surface Temperature** | `avg_temperature` | °C | DESC | Berkeley Earth / NOAA 2024 |
 | 184 | `undefined` | Global Warming | **Surface Temperature Anomaly** | `temperature_anomaly` | °C anomaly | ASC | Berkeley Earth / Copernicus Climate 2024 |
 | 185 | `undefined` | Rainfall | **Average Annual Precipitation** | `annual_precipitation` | mm / year | DESC | World Bank Climate Knowledge Portal / GPCC |
@@ -1086,7 +1086,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Geodetic cadastral surveys excluding permanent inland lakes and major rivers.
 
 ### 100. Capital City Population (`capital_population`)
-- **Subcategory:** geo_capitals (`geo_capitals`)
+- **Subcategory:** Continents and Regions (`geo_continents_regions`)
 - **Category:** `undefined`
 - **Unit:** `residents` (Sort: `DESC`)
 - **Authoritative Source:** UN DESA Urban Prospects 2024
@@ -1094,7 +1094,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Official municipal census counts and UN DESA metropolitan agglomeration boundaries.
 
 ### 101. Total Land Area (Sq Miles) (`land_area_sqmi`)
-- **Subcategory:** geo_land_area (`geo_land_area`)
+- **Subcategory:** Country Area (`geo_country_area`)
 - **Category:** `undefined`
 - **Unit:** `sq miles` (Sort: `DESC`)
 - **Authoritative Source:** UN Statistics Division
@@ -1102,7 +1102,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Direct geometric conversion (1 km² = 0.386102 sq miles) of verified sovereign land area.
 
 ### 102. Inland Water Area Share (`water_area_pct`)
-- **Subcategory:** geo_water_area (`geo_water_area`)
+- **Subcategory:** Coordinates (`geo_coordinates`)
 - **Category:** `undefined`
 - **Unit:** `% surface area` (Sort: `DESC`)
 - **Authoritative Source:** FAO / CIA World Factbook
@@ -1110,7 +1110,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Hydrographic boundary surveys divided by total surface area.
 
 ### 103. Coastline Length (`coastline_length`)
-- **Subcategory:** geo_coastlines (`geo_coastlines`)
+- **Subcategory:** Time Zones (`geo_time_zones`)
 - **Category:** `undefined`
 - **Unit:** `km` (Sort: `DESC`)
 - **Authoritative Source:** World Vector Shoreline / CIA Factbook
@@ -1166,7 +1166,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** UNEP Aridity Index ratio of mean annual precipitation to potential evapotranspiration (P/PET < 0.65).
 
 ### 110. Total Forested Land Area (`forest_area_total_km2`)
-- **Subcategory:** geo_forest_geography (`geo_forest_geography`)
+- **Subcategory:** Natural Wonders (`geo_natural_wonders`)
 - **Category:** `undefined`
 - **Unit:** `km²` (Sort: `DESC`)
 - **Authoritative Source:** FAO Global Forest Resources Assessment 2024
@@ -1182,7 +1182,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Standardized sovereign maritime boundary polygons calculated from territorial basepoints.
 
 ### 112. Mean Terrain Elevation (`mean_elevation_m`)
-- **Subcategory:** geo_geographic_extremes (`geo_geographic_extremes`)
+- **Subcategory:** Earth Structure (`geo_earth_structure`)
 - **Category:** `undefined`
 - **Unit:** `meters` (Sort: `DESC`)
 - **Authoritative Source:** NOAA NCEI ETOPO Global Relief Model
@@ -1190,7 +1190,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Area-weighted spatial average of digital surface elevation cells across sovereign polygon.
 
 ### 113. International Tourist Arrivals (`tourist_arrivals`)
-- **Subcategory:** tour_international_arrivals (`tour_international_arrivals`)
+- **Subcategory:** Tourist Arrivals (`tour_tourist_arrivals`)
 - **Category:** `undefined`
 - **Unit:** `Million tourists` (Sort: `DESC`)
 - **Authoritative Source:** UN Tourism (UNWTO World Tourism Barometer 2024)
@@ -1198,30 +1198,30 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Border immigration passport control tallies and national accommodation guest registration audits.
 
 ### 114. International Tourism Receipts (`tourism_receipts`)
-- **Subcategory:** tour_tourism_receipts (`tour_tourism_receipts`)
+- **Subcategory:** Tourism Revenue (`tour_tourism_revenue`)
 - **Category:** `undefined`
 - **Unit:** `Billion USD` (Sort: `DESC`)
 - **Authoritative Source:** UN Tourism / World Bank 2024
 - **Official Definition:** Expenditures by international inbound visitors on goods and services in the destination country, including transport.
 - **Measurement Methodology:** Balance of Payments (IMF BPM6) travel credit accounts in current US dollars.
 
-### 115. Outbound International Tourism Spending (`outbound_tourism_spend`)
-- **Subcategory:** tour_outbound_tourism (`tour_outbound_tourism`)
+### 115. Cruise Ship Passengers (`cruise_passengers`)
+- **Subcategory:** Cruise Tourism (`tour_cruise_tourism`)
 - **Category:** `undefined`
-- **Unit:** `Billion USD` (Sort: `DESC`)
+- **Unit:** `thousand passengers` (Sort: `DESC`)
 - **Authoritative Source:** UN Tourism (UNWTO 2024)
 - **Official Definition:** Total expenditures incurred by resident travelers outside their country of origin on international trips.
 - **Measurement Methodology:** Balance of Payments travel debit records collected through commercial banking transactions and surveys.
 
 ### 116. Tourism Intensity Ratio (`tourist_intensity`)
-- **Subcategory:** tour_popular_destinations (`tour_popular_destinations`)
+- **Subcategory:** Most Visited Countries (`tour_most_visited_countries`)
 - **Category:** `undefined`
 - **Unit:** `arrivals / resident` (Sort: `DESC`)
 - **Authoritative Source:** UN Tourism / World Bank
 - **Official Definition:** Ratio of international visitor arrivals relative to resident population.
 - **Measurement Methodology:** Annual inbound overnight tourist arrivals divided by national mid-year population.
 
-### 117. Commercial Hotel Bed-Places (`hotel_rooms_count`)
+### 117. Commercial Hotel Rooms (`hotel_rooms_count`)
 - **Subcategory:** Hotels and Accommodation (`tour_hotels_accommodation`)
 - **Category:** `undefined`
 - **Unit:** `thousand rooms` (Sort: `DESC`)
@@ -1230,7 +1230,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** National ministry of tourism registry audits and commercial hospitality inventory tracking.
 
 ### 118. Air Transport Passengers Carried (`air_passengers_carried`)
-- **Subcategory:** tour_airlines_airports (`tour_airlines_airports`)
+- **Subcategory:** Airports (`tour_airports`)
 - **Category:** `undefined`
 - **Unit:** `Million passengers` (Sort: `DESC`)
 - **Authoritative Source:** ICAO / World Bank 2024
@@ -1238,7 +1238,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** ICAO commercial airline monthly traffic reports summing domestic and international flight legs.
 
 ### 119. UNESCO World Heritage Properties (`unesco_world_heritage`)
-- **Subcategory:** tour_heritage_sites (`tour_heritage_sites`)
+- **Subcategory:** UNESCO Heritage Sites (`tour_unesco_sites`)
 - **Category:** `undefined`
 - **Unit:** `sites count` (Sort: `DESC`)
 - **Authoritative Source:** UNESCO World Heritage Centre 2024
@@ -1246,7 +1246,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Official statutory committee inscriptions under the 1972 World Heritage Convention.
 
 ### 120. Designated Biosphere & Ecotourism Reserves (`ecotourism_sites_count`)
-- **Subcategory:** tour_nature_tourism (`tour_nature_tourism`)
+- **Subcategory:** Natural Destinations (`tour_natural_destinations`)
 - **Category:** `undefined`
 - **Unit:** `reserves count` (Sort: `DESC`)
 - **Authoritative Source:** UNESCO MAB Programme / UNEP
@@ -1254,7 +1254,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Designated ecological conservation territories promoting sustainable tourism development.
 
 ### 121. Annual Museum & Heritage Attendances (`museum_visits_annual`)
-- **Subcategory:** tour_cultural_tourism (`tour_cultural_tourism`)
+- **Subcategory:** Popular Cities (`tour_popular_cities`)
 - **Category:** `undefined`
 - **Unit:** `Million visits` (Sort: `DESC`)
 - **Authoritative Source:** UNESCO / International Council of Museums (ICOM)
@@ -1270,7 +1270,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Tourism Satellite Account (TSA) macroeconomic modeling standard.
 
 ### 123. Travel & Tourism Development Index (`travel_tourism_dev_idx`)
-- **Subcategory:** tour_travel_competitiveness (`tour_travel_competitiveness`)
+- **Subcategory:** Travel Costs (`tour_travel_costs`)
 - **Category:** `undefined`
 - **Unit:** `score (1-7)` (Sort: `DESC`)
 - **Authoritative Source:** World Economic Forum (WEF TTDI 2024)
@@ -1278,7 +1278,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** 112 indicators across 17 pillars covering business environment, safety, health, price competitiveness, infrastructure, and natural resources.
 
 ### 124. Visa-Free Destinations Accessible (`visa_free_access_destinations`)
-- **Subcategory:** tour_visa_travel (`tour_visa_travel`)
+- **Subcategory:** Visa Access (`tour_visa_access`)
 - **Category:** `undefined`
 - **Unit:** `destinations` (Sort: `DESC`)
 - **Authoritative Source:** Henley & Partners / IATA 2024
@@ -1302,7 +1302,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Net national grid consumption divided by mid-year population in kilowatt-hours.
 
 ### 127. Gross Electricity Generation (`electricity_generation`)
-- **Subcategory:** energy_electricity_gen (`energy_electricity_gen`)
+- **Subcategory:** Electricity Generation (`energy_electricity_generation`)
 - **Category:** `undefined`
 - **Unit:** `TWh` (Sort: `DESC`)
 - **Authoritative Source:** Ember / IEA 2024
@@ -1334,7 +1334,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Grid operator transmission data calibrated with installed capacity capacity-factor modeling.
 
 ### 131. Hydroelectric Generation (`hydro_generation_twh`)
-- **Subcategory:** energy_hydro (`energy_hydro`)
+- **Subcategory:** Hydropower (`energy_hydropower`)
 - **Category:** `undefined`
 - **Unit:** `TWh` (Sort: `DESC`)
 - **Authoritative Source:** IEA / International Hydropower Association 2024
@@ -1374,7 +1374,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Standard volumetric measurement at standard temperature (15°C) and pressure (101.325 kPa).
 
 ### 136. Electricity Access Rate (`electricity_access_pct`)
-- **Subcategory:** energy_access (`energy_access`)
+- **Subcategory:** Electricity Access (`energy_electricity_access`)
 - **Category:** `undefined`
 - **Unit:** `% of population` (Sort: `DESC`)
 - **Authoritative Source:** World Bank Tracking SDG 7 2024
@@ -1382,7 +1382,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Multilevel logistic regression combining national electrification household surveys and grid connection databases.
 
 ### 137. Energy Intensity of Economy (`energy_intensity_level`)
-- **Subcategory:** energy_efficiency (`energy_efficiency`)
+- **Subcategory:** Energy Efficiency (`energy_energy_efficiency`)
 - **Category:** `undefined`
 - **Unit:** `MJ / $2017 PPP GDP` (Sort: `ASC`)
 - **Authoritative Source:** IEA / World Bank 2024
@@ -1390,7 +1390,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Energy consumed divided by economic output: lower values signify greater macroeconomic energy efficiency.
 
 ### 138. Low-Carbon Clean Power Share (`clean_power_share`)
-- **Subcategory:** energy_grid (`energy_grid`)
+- **Subcategory:** Electricity Prices (`energy_electricity_prices`)
 - **Category:** `undefined`
 - **Unit:** `% of total power` (Sort: `DESC`)
 - **Authoritative Source:** Ember Global Electricity Review 2024
@@ -1398,7 +1398,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Sum of hydro, solar, wind, nuclear, bioenergy, and geothermal generation divided by total generation.
 
 ### 139. Energy Transition Index (ETI) (`energy_transition_index`)
-- **Subcategory:** energy_transition (`energy_transition`)
+- **Subcategory:** Energy Trade (`energy_energy_trade`)
 - **Category:** `undefined`
 - **Unit:** `score (0-100)` (Sort: `DESC`)
 - **Authoritative Source:** World Economic Forum (WEF ETI 2024)
@@ -1414,7 +1414,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Laspeyres index weighting national physical crop tonnages by international producer prices.
 
 ### 141. Cereal Yield (`cereal_yield`)
-- **Subcategory:** agri_cereals (`agri_cereals`)
+- **Subcategory:** Food Production (`agri_food_production`)
 - **Category:** `undefined`
 - **Unit:** `kg / hectare` (Sort: `DESC`)
 - **Authoritative Source:** FAO / World Bank 2024
@@ -1454,7 +1454,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Agricultural engineering census of operating pump, canal, and sprinkler networks.
 
 ### 146. Certified Organic Farmland Share (`organic_share_pct`)
-- **Subcategory:** agri_organic (`agri_organic`)
+- **Subcategory:** Organic Farming (`agri_organic_farming`)
 - **Category:** `undefined`
 - **Unit:** `% of agricultural land` (Sort: `DESC`)
 - **Authoritative Source:** FiBL / IFOAM Organics International 2024
@@ -1478,7 +1478,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Consumer retail food price sampling across urban and rural markets over 12 months.
 
 ### 149. Fertilizer Consumption Rate (`fertilizer_consumption`)
-- **Subcategory:** agri_fertilizers (`agri_fertilizers`)
+- **Subcategory:** Fertilisers (`agri_fertilisers`)
 - **Category:** `undefined`
 - **Unit:** `kg / ha arable land` (Sort: `DESC`)
 - **Authoritative Source:** FAO FAOSTAT 2024
@@ -1486,7 +1486,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Domestic fertilizer production plus imports minus exports divided by arable land area.
 
 ### 150. Pesticide Application Rate (`pesticide_use_per_ha`)
-- **Subcategory:** agri_pesticides (`agri_pesticides`)
+- **Subcategory:** Farm Productivity (`agri_farm_productivity`)
 - **Category:** `undefined`
 - **Unit:** `kg / hectare` (Sort: `ASC`)
 - **Authoritative Source:** FAO FAOSTAT 2024
@@ -1494,7 +1494,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Commercial agricultural pesticide sales and import registries divided by cropland area.
 
 ### 151. Agricultural Mechanization Density (`tractors_per_100sqkm`)
-- **Subcategory:** agri_machinery (`agri_machinery`)
+- **Subcategory:** Agricultural Employment (`agri_agricultural_employment`)
 - **Category:** `undefined`
 - **Unit:** `tractors / 100 km² arable` (Sort: `DESC`)
 - **Authoritative Source:** FAO FAOSTAT
@@ -1502,7 +1502,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Agricultural machinery census audits and commercial equipment registration logs.
 
 ### 152. Agricultural Product Exports (`agri_exports_usd`)
-- **Subcategory:** agri_trade (`agri_trade`)
+- **Subcategory:** Agricultural Exports (`agri_agricultural_exports`)
 - **Category:** `undefined`
 - **Unit:** `Billion USD` (Sort: `DESC`)
 - **Authoritative Source:** WTO / FAOSTAT 2024
@@ -1510,7 +1510,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Standard International Trade Classification (SITC Section 0, 1, 22, 4) customs values in USD.
 
 ### 153. Household Food Waste Per Capita (`food_waste_per_capita`)
-- **Subcategory:** agri_food_waste (`agri_food_waste`)
+- **Subcategory:** Food Loss and Waste (`agri_food_loss_waste`)
 - **Category:** `undefined`
 - **Unit:** `kg / person / year` (Sort: `ASC`)
 - **Authoritative Source:** UNEP Food Waste Index 2024
@@ -1518,7 +1518,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Direct waste compositional compositional audits and household diary tracking surveys.
 
 ### 154. Electoral Democracy Rating (`democracy_score`)
-- **Subcategory:** pol_govt_systems (`pol_govt_systems`)
+- **Subcategory:** Political Systems (`pol_political_systems`)
 - **Category:** `undefined`
 - **Unit:** `score (0-10)` (Sort: `DESC`)
 - **Authoritative Source:** EIU Democracy Index 2024
@@ -1526,7 +1526,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Multi-indicator assessment of electoral pluralism, checks and balances, and universal franchise.
 
 ### 155. Political Stability & Absence of Violence (`political_stability_idx`)
-- **Subcategory:** pol_heads_state (`pol_heads_state`)
+- **Subcategory:** Heads of State (`pol_heads_of_state`)
 - **Category:** `undefined`
 - **Unit:** `score (-2.5 to 2.5)` (Sort: `DESC`)
 - **Authoritative Source:** World Bank Worldwide Governance Indicators (WGI 2024)
@@ -1558,7 +1558,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Varieties of Democracy (V-Dem) expert coding and Bayesian measurement modeling.
 
 ### 159. Current Constitution Lifespan (`constitutional_age_years`)
-- **Subcategory:** pol_constitutions (`pol_constitutions`)
+- **Subcategory:** Government Structure (`pol_government_structure`)
 - **Category:** `undefined`
 - **Unit:** `years in effect` (Sort: `DESC`)
 - **Authoritative Source:** Comparative Constitutions Project (CCP)
@@ -1566,7 +1566,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Constitutional text analysis tracking formal promulgation dates and structural overhauls.
 
 ### 160. Democracy Index Score (`pol_democracy_score`)
-- **Subcategory:** pol_democracy_indices (`pol_democracy_indices`)
+- **Subcategory:** Heads of Government (`pol_heads_of_government`)
 - **Category:** `undefined`
 - **Unit:** `score (0-10)` (Sort: `DESC`)
 - **Authoritative Source:** Economist Intelligence Unit (EIU 2024)
@@ -1590,7 +1590,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Statistical standardization of composite corruption assessments onto a 0-100 scale.
 
 ### 163. Physical Integrity Rights Score (`human_rights_score`)
-- **Subcategory:** pol_human_rights (`pol_human_rights`)
+- **Subcategory:** Women in Government (`pol_women_in_government`)
 - **Category:** `undefined`
 - **Unit:** `score (0-1)` (Sort: `DESC`)
 - **Authoritative Source:** Human Rights Protection Scores / V-Dem
@@ -1598,7 +1598,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Bayesian latent trait model of human rights reports from the UN, Amnesty International, and US State Department.
 
 ### 164. Civil Liberties Index (`civil_liberties_score`)
-- **Subcategory:** pol_civil_liberties (`pol_civil_liberties`)
+- **Subcategory:** Public Services (`pol_public_services`)
 - **Category:** `undefined`
 - **Unit:** `score (0-60)` (Sort: `DESC`)
 - **Authoritative Source:** Freedom House (Freedom in the World 2024)
@@ -1606,7 +1606,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Expert ratings on a 15-question civil liberties checklist scored 0 to 4 points each.
 
 ### 165. Multilateral UN Treaties Ratified (`un_treaties_ratified`)
-- **Subcategory:** pol_intl_organizations (`pol_intl_organizations`)
+- **Subcategory:** International Memberships (`pol_international_memberships`)
 - **Category:** `undefined`
 - **Unit:** `treaties count` (Sort: `DESC`)
 - **Authoritative Source:** United Nations Treaty Collection (UNTC 2024)
@@ -1614,7 +1614,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Official UNTC legal registry of instruments of ratification, accession, and succession.
 
 ### 166. Global Diplomatic Network Size (`diplomatic_missions_abroad`)
-- **Subcategory:** pol_diplomacy (`pol_diplomacy`)
+- **Subcategory:** Administrative Divisions (`pol_administrative_divisions`)
 - **Category:** `undefined`
 - **Unit:** `missions count` (Sort: `DESC`)
 - **Authoritative Source:** Lowy Institute Global Diplomacy Index 2024
@@ -1622,7 +1622,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Foreign ministry official directory verification of accredited overseas diplomatic missions.
 
 ### 167. Global Peace Index Score (`pol_peace_index`)
-- **Subcategory:** pol_conflicts_peace (`pol_conflicts_peace`)
+- **Subcategory:** Treaties and Agreements (`pol_treaties_agreements`)
 - **Category:** `undefined`
 - **Unit:** `score (1-5)` (Sort: `ASC`)
 - **Authoritative Source:** Institute for Economics & Peace (IEP 2024)
@@ -1654,7 +1654,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Aeronautical Information Publications (AIP) and international civil aviation registries.
 
 ### 171. Container Port Throughput (`port_traffic_teu`)
-- **Subcategory:** infra_ports (`infra_ports`)
+- **Subcategory:** Seaports (`infra_seaports`)
 - **Category:** `undefined`
 - **Unit:** `Million TEU` (Sort: `DESC`)
 - **Authoritative Source:** World Bank / AAPA 2024
@@ -1670,7 +1670,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Structural engineering blueprints and national highway administration records.
 
 ### 173. Registered Large Dams (`large_dams_count`)
-- **Subcategory:** infra_dams (`infra_dams`)
+- **Subcategory:** Highways (`infra_highways`)
 - **Category:** `undefined`
 - **Unit:** `dams count` (Sort: `DESC`)
 - **Authoritative Source:** International Commission on Large Dams (ICOLD)
@@ -1678,7 +1678,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** ICOLD World Register of Dams statutory water resource audits.
 
 ### 174. Electrification Rate (`power_grid_reliability`)
-- **Subcategory:** infra_electricity_grid (`infra_electricity_grid`)
+- **Subcategory:** Electricity Infrastructure (`infra_electricity_infra`)
 - **Category:** `undefined`
 - **Unit:** `% population` (Sort: `DESC`)
 - **Authoritative Source:** World Bank SE4ALL 2024
@@ -1686,7 +1686,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Multilevel survey modeling and utility customer meter database verification.
 
 ### 175. Mobile Base Station Density (`mobile_cell_towers`)
-- **Subcategory:** infra_telecom_infra (`infra_telecom_infra`)
+- **Subcategory:** Public Transport (`infra_public_transport`)
 - **Category:** `undefined`
 - **Unit:** `towers / 10k people` (Sort: `DESC`)
 - **Authoritative Source:** ITU / GSMA Intelligence 2024
@@ -1742,7 +1742,7 @@ Every indicator maps directly to an official subcategory under the 20 primary gl
 - **Measurement Methodology:** Household living conditions surveys based on bedroom-to-occupant ratio standards.
 
 ### 182. Transport Infrastructure Investment (`transport_infrastructure_inv`)
-- **Subcategory:** infra_transport_infra (`infra_transport_infra`)
+- **Subcategory:** High-Speed Rail (`infra_high_speed_rail`)
 - **Category:** `undefined`
 - **Unit:** `% of GDP` (Sort: `DESC`)
 - **Authoritative Source:** OECD International Transport Forum (ITF 2024)

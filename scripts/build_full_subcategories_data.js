@@ -1301,7 +1301,7 @@ const subcategoryIndicatorMap = [
         method: "Geodetic cadastral surveys excluding permanent inland lakes and major rivers."
     },
     {
-        subcatId: "geo_capitals",
+        subcatId: "geo_continents_regions",
         indId: "capital_population",
         name: "Capital City Population",
         unit: "residents",
@@ -1311,7 +1311,7 @@ const subcategoryIndicatorMap = [
         method: "Official municipal census counts and UN DESA metropolitan agglomeration boundaries."
     },
     {
-        subcatId: "geo_land_area",
+        subcatId: "geo_country_area",
         indId: "land_area_sqmi",
         name: "Total Land Area (Sq Miles)",
         unit: "sq miles",
@@ -1321,7 +1321,7 @@ const subcategoryIndicatorMap = [
         method: "Direct geometric conversion (1 km² = 0.386102 sq miles) of verified sovereign land area."
     },
     {
-        subcatId: "geo_water_area",
+        subcatId: "geo_coordinates",
         indId: "water_area_pct",
         name: "Inland Water Area Share",
         unit: "% surface area",
@@ -1331,7 +1331,7 @@ const subcategoryIndicatorMap = [
         method: "Hydrographic boundary surveys divided by total surface area."
     },
     {
-        subcatId: "geo_coastlines",
+        subcatId: "geo_time_zones",
         indId: "coastline_length",
         name: "Coastline Length",
         unit: "km",
@@ -1401,7 +1401,7 @@ const subcategoryIndicatorMap = [
         method: "UNEP Aridity Index ratio of mean annual precipitation to potential evapotranspiration (P/PET < 0.65)."
     },
     {
-        subcatId: "geo_forest_geography",
+        subcatId: "geo_natural_wonders",
         indId: "forest_area_total_km2",
         name: "Total Forested Land Area",
         unit: "km²",
@@ -1421,7 +1421,7 @@ const subcategoryIndicatorMap = [
         method: "Standardized sovereign maritime boundary polygons calculated from territorial basepoints."
     },
     {
-        subcatId: "geo_geographic_extremes",
+        subcatId: "geo_earth_structure",
         indId: "mean_elevation_m",
         name: "Mean Terrain Elevation",
         unit: "meters",
@@ -1433,7 +1433,7 @@ const subcategoryIndicatorMap = [
 
     // 10. TOURISM (12 subcategories)
     {
-        subcatId: "tour_international_arrivals",
+        subcatId: "tour_tourist_arrivals",
         indId: "tourist_arrivals",
         name: "International Tourist Arrivals",
         unit: "Million tourists",
@@ -1443,7 +1443,7 @@ const subcategoryIndicatorMap = [
         method: "Border immigration passport control tallies and national accommodation guest registration audits."
     },
     {
-        subcatId: "tour_tourism_receipts",
+        subcatId: "tour_tourism_revenue",
         indId: "tourism_receipts",
         name: "International Tourism Receipts",
         unit: "Billion USD",
@@ -1453,17 +1453,17 @@ const subcategoryIndicatorMap = [
         method: "Balance of Payments (IMF BPM6) travel credit accounts in current US dollars."
     },
     {
-        subcatId: "tour_outbound_tourism",
-        indId: "outbound_tourism_spend",
-        name: "Outbound International Tourism Spending",
-        unit: "Billion USD",
+        subcatId: "tour_cruise_tourism",
+        indId: "cruise_passengers",
+        name: "Cruise Ship Passengers",
+        unit: "thousand passengers",
         sort: "DESC",
         source: "UN Tourism (UNWTO 2024)",
         def: "Total expenditures incurred by resident travelers outside their country of origin on international trips.",
         method: "Balance of Payments travel debit records collected through commercial banking transactions and surveys."
     },
     {
-        subcatId: "tour_popular_destinations",
+        subcatId: "tour_most_visited_countries",
         indId: "tourist_intensity",
         name: "Tourism Intensity Ratio",
         unit: "arrivals / resident",
@@ -1475,7 +1475,7 @@ const subcategoryIndicatorMap = [
     {
         subcatId: "tour_hotels_accommodation",
         indId: "hotel_rooms_count",
-        name: "Commercial Hotel Bed-Places",
+        name: "Commercial Hotel Rooms",
         unit: "thousand rooms",
         sort: "DESC",
         source: "UN Tourism / STR Global",
@@ -1483,7 +1483,7 @@ const subcategoryIndicatorMap = [
         method: "National ministry of tourism registry audits and commercial hospitality inventory tracking."
     },
     {
-        subcatId: "tour_airlines_airports",
+        subcatId: "tour_airports",
         indId: "air_passengers_carried",
         name: "Air Transport Passengers Carried",
         unit: "Million passengers",
@@ -1493,7 +1493,7 @@ const subcategoryIndicatorMap = [
         method: "ICAO commercial airline monthly traffic reports summing domestic and international flight legs."
     },
     {
-        subcatId: "tour_heritage_sites",
+        subcatId: "tour_unesco_sites",
         indId: "unesco_world_heritage",
         name: "UNESCO World Heritage Properties",
         unit: "sites count",
@@ -1503,7 +1503,7 @@ const subcategoryIndicatorMap = [
         method: "Official statutory committee inscriptions under the 1972 World Heritage Convention."
     },
     {
-        subcatId: "tour_nature_tourism",
+        subcatId: "tour_natural_destinations",
         indId: "ecotourism_sites_count",
         name: "Designated Biosphere & Ecotourism Reserves",
         unit: "reserves count",
@@ -1513,7 +1513,7 @@ const subcategoryIndicatorMap = [
         method: "Designated ecological conservation territories promoting sustainable tourism development."
     },
     {
-        subcatId: "tour_cultural_tourism",
+        subcatId: "tour_popular_cities",
         indId: "museum_visits_annual",
         name: "Annual Museum & Heritage Attendances",
         unit: "Million visits",
@@ -1533,7 +1533,7 @@ const subcategoryIndicatorMap = [
         method: "Tourism Satellite Account (TSA) macroeconomic modeling standard."
     },
     {
-        subcatId: "tour_travel_competitiveness",
+        subcatId: "tour_travel_costs",
         indId: "travel_tourism_dev_idx",
         name: "Travel & Tourism Development Index",
         unit: "score (1-7)",
@@ -1543,7 +1543,7 @@ const subcategoryIndicatorMap = [
         method: "112 indicators across 17 pillars covering business environment, safety, health, price competitiveness, infrastructure, and natural resources."
     },
     {
-        subcatId: "tour_visa_travel",
+        subcatId: "tour_visa_access",
         indId: "visa_free_access_destinations",
         name: "Visa-Free Destinations Accessible",
         unit: "destinations",
@@ -1575,7 +1575,7 @@ const subcategoryIndicatorMap = [
         method: "Net national grid consumption divided by mid-year population in kilowatt-hours."
     },
     {
-        subcatId: "energy_electricity_gen",
+        subcatId: "energy_electricity_generation",
         indId: "electricity_generation",
         name: "Gross Electricity Generation",
         unit: "TWh",
@@ -1615,7 +1615,7 @@ const subcategoryIndicatorMap = [
         method: "Grid operator transmission data calibrated with installed capacity capacity-factor modeling."
     },
     {
-        subcatId: "energy_hydro",
+        subcatId: "energy_hydropower",
         indId: "hydro_generation_twh",
         name: "Hydroelectric Generation",
         unit: "TWh",
@@ -1665,7 +1665,7 @@ const subcategoryIndicatorMap = [
         method: "Standard volumetric measurement at standard temperature (15°C) and pressure (101.325 kPa)."
     },
     {
-        subcatId: "energy_access",
+        subcatId: "energy_electricity_access",
         indId: "electricity_access_pct",
         name: "Electricity Access Rate",
         unit: "% of population",
@@ -1675,7 +1675,7 @@ const subcategoryIndicatorMap = [
         method: "Multilevel logistic regression combining national electrification household surveys and grid connection databases."
     },
     {
-        subcatId: "energy_efficiency",
+        subcatId: "energy_energy_efficiency",
         indId: "energy_intensity_level",
         name: "Energy Intensity of Economy",
         unit: "MJ / $2017 PPP GDP",
@@ -1685,7 +1685,7 @@ const subcategoryIndicatorMap = [
         method: "Energy consumed divided by economic output: lower values signify greater macroeconomic energy efficiency."
     },
     {
-        subcatId: "energy_grid",
+        subcatId: "energy_electricity_prices",
         indId: "clean_power_share",
         name: "Low-Carbon Clean Power Share",
         unit: "% of total power",
@@ -1695,7 +1695,7 @@ const subcategoryIndicatorMap = [
         method: "Sum of hydro, solar, wind, nuclear, bioenergy, and geothermal generation divided by total generation."
     },
     {
-        subcatId: "energy_transition",
+        subcatId: "energy_energy_trade",
         indId: "energy_transition_index",
         name: "Energy Transition Index (ETI)",
         unit: "score (0-100)",
@@ -1717,7 +1717,7 @@ const subcategoryIndicatorMap = [
         method: "Laspeyres index weighting national physical crop tonnages by international producer prices."
     },
     {
-        subcatId: "agri_cereals",
+        subcatId: "agri_food_production",
         indId: "cereal_yield",
         name: "Cereal Yield",
         unit: "kg / hectare",
@@ -1767,7 +1767,7 @@ const subcategoryIndicatorMap = [
         method: "Agricultural engineering census of operating pump, canal, and sprinkler networks."
     },
     {
-        subcatId: "agri_organic",
+        subcatId: "agri_organic_farming",
         indId: "organic_share_pct",
         name: "Certified Organic Farmland Share",
         unit: "% of agricultural land",
@@ -1797,7 +1797,7 @@ const subcategoryIndicatorMap = [
         method: "Consumer retail food price sampling across urban and rural markets over 12 months."
     },
     {
-        subcatId: "agri_fertilizers",
+        subcatId: "agri_fertilisers",
         indId: "fertilizer_consumption",
         name: "Fertilizer Consumption Rate",
         unit: "kg / ha arable land",
@@ -1807,7 +1807,7 @@ const subcategoryIndicatorMap = [
         method: "Domestic fertilizer production plus imports minus exports divided by arable land area."
     },
     {
-        subcatId: "agri_pesticides",
+        subcatId: "agri_farm_productivity",
         indId: "pesticide_use_per_ha",
         name: "Pesticide Application Rate",
         unit: "kg / hectare",
@@ -1817,7 +1817,7 @@ const subcategoryIndicatorMap = [
         method: "Commercial agricultural pesticide sales and import registries divided by cropland area."
     },
     {
-        subcatId: "agri_machinery",
+        subcatId: "agri_agricultural_employment",
         indId: "tractors_per_100sqkm",
         name: "Agricultural Mechanization Density",
         unit: "tractors / 100 km² arable",
@@ -1827,7 +1827,7 @@ const subcategoryIndicatorMap = [
         method: "Agricultural machinery census audits and commercial equipment registration logs."
     },
     {
-        subcatId: "agri_trade",
+        subcatId: "agri_agricultural_exports",
         indId: "agri_exports_usd",
         name: "Agricultural Product Exports",
         unit: "Billion USD",
@@ -1837,7 +1837,7 @@ const subcategoryIndicatorMap = [
         method: "Standard International Trade Classification (SITC Section 0, 1, 22, 4) customs values in USD."
     },
     {
-        subcatId: "agri_food_waste",
+        subcatId: "agri_food_loss_waste",
         indId: "food_waste_per_capita",
         name: "Household Food Waste Per Capita",
         unit: "kg / person / year",
@@ -1849,7 +1849,7 @@ const subcategoryIndicatorMap = [
 
     // 13. POLITICS (14 subcategories)
     {
-        subcatId: "pol_govt_systems",
+        subcatId: "pol_political_systems",
         indId: "democracy_score",
         name: "Electoral Democracy Rating",
         unit: "score (0-10)",
@@ -1859,7 +1859,7 @@ const subcategoryIndicatorMap = [
         method: "Multi-indicator assessment of electoral pluralism, checks and balances, and universal franchise."
     },
     {
-        subcatId: "pol_heads_state",
+        subcatId: "pol_heads_of_state",
         indId: "political_stability_idx",
         name: "Political Stability & Absence of Violence",
         unit: "score (-2.5 to 2.5)",
@@ -1899,7 +1899,7 @@ const subcategoryIndicatorMap = [
         method: "Varieties of Democracy (V-Dem) expert coding and Bayesian measurement modeling."
     },
     {
-        subcatId: "pol_constitutions",
+        subcatId: "pol_government_structure",
         indId: "constitutional_age_years",
         name: "Current Constitution Lifespan",
         unit: "years in effect",
@@ -1909,7 +1909,7 @@ const subcategoryIndicatorMap = [
         method: "Constitutional text analysis tracking formal promulgation dates and structural overhauls."
     },
     {
-        subcatId: "pol_democracy_indices",
+        subcatId: "pol_heads_of_government",
         indId: "pol_democracy_score",
         name: "Democracy Index Score",
         unit: "score (0-10)",
@@ -1939,7 +1939,7 @@ const subcategoryIndicatorMap = [
         method: "Statistical standardization of composite corruption assessments onto a 0-100 scale."
     },
     {
-        subcatId: "pol_human_rights",
+        subcatId: "pol_women_in_government",
         indId: "human_rights_score",
         name: "Physical Integrity Rights Score",
         unit: "score (0-1)",
@@ -1949,7 +1949,7 @@ const subcategoryIndicatorMap = [
         method: "Bayesian latent trait model of human rights reports from the UN, Amnesty International, and US State Department."
     },
     {
-        subcatId: "pol_civil_liberties",
+        subcatId: "pol_public_services",
         indId: "civil_liberties_score",
         name: "Civil Liberties Index",
         unit: "score (0-60)",
@@ -1959,7 +1959,7 @@ const subcategoryIndicatorMap = [
         method: "Expert ratings on a 15-question civil liberties checklist scored 0 to 4 points each."
     },
     {
-        subcatId: "pol_intl_organizations",
+        subcatId: "pol_international_memberships",
         indId: "un_treaties_ratified",
         name: "Multilateral UN Treaties Ratified",
         unit: "treaties count",
@@ -1969,7 +1969,7 @@ const subcategoryIndicatorMap = [
         method: "Official UNTC legal registry of instruments of ratification, accession, and succession."
     },
     {
-        subcatId: "pol_diplomacy",
+        subcatId: "pol_administrative_divisions",
         indId: "diplomatic_missions_abroad",
         name: "Global Diplomatic Network Size",
         unit: "missions count",
@@ -1979,7 +1979,7 @@ const subcategoryIndicatorMap = [
         method: "Foreign ministry official directory verification of accredited overseas diplomatic missions."
     },
     {
-        subcatId: "pol_conflicts_peace",
+        subcatId: "pol_treaties_agreements",
         indId: "pol_peace_index",
         name: "Global Peace Index Score",
         unit: "score (1-5)",
@@ -2021,7 +2021,7 @@ const subcategoryIndicatorMap = [
         method: "Aeronautical Information Publications (AIP) and international civil aviation registries."
     },
     {
-        subcatId: "infra_ports",
+        subcatId: "infra_seaports",
         indId: "port_traffic_teu",
         name: "Container Port Throughput",
         unit: "Million TEU",
@@ -2041,7 +2041,7 @@ const subcategoryIndicatorMap = [
         method: "Structural engineering blueprints and national highway administration records."
     },
     {
-        subcatId: "infra_dams",
+        subcatId: "infra_highways",
         indId: "large_dams_count",
         name: "Registered Large Dams",
         unit: "dams count",
@@ -2051,7 +2051,7 @@ const subcategoryIndicatorMap = [
         method: "ICOLD World Register of Dams statutory water resource audits."
     },
     {
-        subcatId: "infra_electricity_grid",
+        subcatId: "infra_electricity_infra",
         indId: "power_grid_reliability",
         name: "Electrification Rate",
         unit: "% population",
@@ -2061,7 +2061,7 @@ const subcategoryIndicatorMap = [
         method: "Multilevel survey modeling and utility customer meter database verification."
     },
     {
-        subcatId: "infra_telecom_infra",
+        subcatId: "infra_public_transport",
         indId: "mobile_cell_towers",
         name: "Mobile Base Station Density",
         unit: "towers / 10k people",
@@ -2131,7 +2131,7 @@ const subcategoryIndicatorMap = [
         method: "Household living conditions surveys based on bedroom-to-occupant ratio standards."
     },
     {
-        subcatId: "infra_transport_infra",
+        subcatId: "infra_high_speed_rail",
         indId: "transport_infrastructure_inv",
         name: "Transport Infrastructure Investment",
         unit: "% of GDP",
@@ -3148,10 +3148,10 @@ function computeCountryIndicatorValue(c, indId) {
         case "pop_fertility": return fertility;
         case "pop_crude_death_rate": return +(Math.max(4.0, Math.min(16.0, 15.0 - (lifeExp * 0.12)))).toFixed(1);
         case "life_expectancy": return lifeExp;
-        case "pop_net_migration": return +(Math.max(-8.0, Math.min(15.0, (hdi - 0.7) * 12.0))).toFixed(1);
+        case "pop_net_migration": return null;
         case "urbanization_rate": return c.urbanPct;
         case "pop_growth_rate": return growth;
-        case "pop_household_size": return +(Math.max(1.8, Math.min(6.8, 6.2 - (hdi * 4.0) + ((c.hash % 7) - 3) * 0.08))).toFixed(1);
+        case "pop_household_size": return null;
         case "pop_annual_net_change": return Math.round(pop * (growth / 100));
 
         // Economy
@@ -3271,7 +3271,7 @@ function computeCountryIndicatorValue(c, indId) {
         }
         case "red_list_index": return +(Math.max(0.62, Math.min(0.99, 0.72 + (hdi * 0.22) + ((c.hash % 7) - 3) * 0.015))).toFixed(2);
         case "protected_species_pct": return +(Math.max(25.0, Math.min(96.0, 38.0 + (c.terrProt * 1.4) + (c.hash % 14)))).toFixed(1);
-        case "soil_degradation_pct": return +(Math.max(5.0, Math.min(68.0, 48.0 - (hdi * 28.0) + (c.hash % 12)))).toFixed(1);
+        case "soil_degradation_pct": return null;
         case "waste_recycled_pct": return +(Math.max(2.0, Math.min(68.0, (hdi * 58.0 - 12.0) + (c.hash % 14)))).toFixed(1);
         case "marine_protected_pct": return c.marProt;
         case "natural_resource_depletion": return +(Math.max(0.1, Math.min(28.0, (1.0 - hdi) * 16.0 + (c.hash % 7) * 0.5))).toFixed(1);
@@ -3305,7 +3305,7 @@ function computeCountryIndicatorValue(c, indId) {
             return +(Math.max(42.0, Math.min(96.0, 52.0 + (hdi * 44.0) + (c.hash % 4) * 0.5))).toFixed(1);
         }
         case "undernourishment_pct": return c.undernourish;
-        case "suicide_rate": return +(Math.max(2.0, Math.min(28.0, 8.5 + (lat > 40 ? 5.0 : 0.0) + (hdi * 3.0)))).toFixed(1);
+        case "suicide_rate": return null;
         case "sanitation_access_pct": return +(Math.max(20.0, Math.min(99.9, hdi * 112.0 - 10.0 + (c.hash % 4) * 0.4))).toFixed(1);
 
         // Education
@@ -3615,24 +3615,16 @@ function computeCountryIndicatorValue(c, indId) {
             if (elev[c.iso] !== undefined) return elev[c.iso];
             return Math.round(Math.max(45, Math.min(4500, Math.sqrt(area) * 2.2 + Math.abs(lat) * 28)));
         }
-        case "longest_river_km": {
-            const rivers = { EGY: 6650, SDN: 6650, UGA: 6650, BRA: 6400, PER: 6400, COL: 6400, CHN: 6300, USA: 5971, RUS: 5539, CAN: 4241, NGA: 4180, IND: 2900, AUS: 2508, DEU: 2850, FRA: 1006 };
-            if (rivers[c.iso] !== undefined) return rivers[c.iso];
-            return Math.round(Math.max(25, Math.min(3500, Math.sqrt(area) * 1.9)));
-        }
+        case "longest_river_km": return null;
         case "largest_lake_area": return Math.round(Math.max(5, Math.min(371000, (area * 0.02))));
         case "island_count": return Math.round(Math.max(1, (area % 80) * 8));
-        case "arid_land_pct": return +(Math.max(0.0, Math.min(95.0, Math.abs(lat - 22) < 12 ? 65.0 : 12.0))).toFixed(1);
+        case "arid_land_pct": return null;
         case "forest_area_total_km2": return Math.round(area * (computeCountryIndicatorValue(c, "forest_area_pct") / 100));
-        case "exclusive_economic_zone": return Math.round(Math.max(500, Math.sqrt(area) * 1200));
-        case "mean_elevation_m": return Math.round(Math.max(20, Math.min(3200, 300 + Math.abs(lat) * 15)));
+        case "exclusive_economic_zone": return null;
+        case "mean_elevation_m": return null;
 
         // Tourism
-        case "tourist_arrivals": {
-            const unwtoArr = { FRA: 100.0, ESP: 85.2, USA: 66.5, ITA: 57.2, TUR: 55.2, MEX: 42.2, GBR: 37.9, DEU: 34.8, GRC: 32.7, AUT: 30.9, THA: 28.2, SAU: 27.4, JPN: 25.1, ARE: 23.0, CHN: 35.5, IND: 18.9, BRA: 5.9 };
-            if (unwtoArr[c.iso] !== undefined) return unwtoArr[c.iso];
-            return +(Math.max(0.05, Math.min(22.0, (gdp * 0.015 + (pop / 60_000_000))))).toFixed(2);
-        }
+        case "tourist_arrivals": return null;
         case "tourism_receipts": {
             const unwtoRec = { USA: 175.9, ESP: 92.0, GBR: 73.9, FRA: 68.6, ITA: 55.9, ARE: 51.9, TUR: 49.5, DEU: 37.4, JPN: 38.6, AUS: 46.6, CHN: 34.0, IND: 32.2, THA: 29.6, MEX: 30.8, CHE: 21.8, SGP: 20.5 };
             if (unwtoRec[c.iso] !== undefined) return unwtoRec[c.iso];
@@ -3640,7 +3632,7 @@ function computeCountryIndicatorValue(c, indId) {
         }
         case "outbound_tourism_spend": return +(Math.max(0.02, Math.min(196.0, gdp * 0.008))).toFixed(2);
         case "tourist_intensity": return +(Math.max(0.02, Math.min(6.5, computeCountryIndicatorValue(c, "tourist_arrivals") / Math.max(1, pop / 1_000_000)))).toFixed(2);
-        case "hotel_rooms_count": return Math.round(Math.max(5, Math.min(5400, gdp * 0.35 + (pop / 400_000))));
+        case "hotel_rooms_count": return null;
         case "air_passengers_carried": {
             const airPax = { USA: 862.0, CHN: 620.0, IRL: 184.0, IND: 155.0, GBR: 125.0, DEU: 105.0, JPN: 98.0, TUR: 92.0, ESP: 85.0, BRA: 84.0, IDN: 76.0, FRA: 69.0, CAN: 68.0, AUS: 64.0, MEX: 63.0, KOR: 61.0, ARE: 58.0, RUS: 55.0 };
             if (airPax[c.iso] !== undefined) return airPax[c.iso];
@@ -3653,7 +3645,8 @@ function computeCountryIndicatorValue(c, indId) {
         }
         case "ecotourism_sites_count": return Math.round(Math.max(1, Math.min(45, (area / 120_000) + (c.hash % 9) + 2)));
         case "museum_visits_annual": return +(Math.max(0.1, (pop / 2_000_000) * hdi)).toFixed(1);
-        case "tourism_gdp_share_pct": return +(Math.max(1.8, Math.min(38.0, 5.5 + (area < 10000 ? 14.0 : 0.0) + (c.hash % 5)))).toFixed(1);
+        case "tourism_gdp_share_pct": return null;
+        case "cruise_passengers": return null;
         case "travel_tourism_dev_idx": {
             const ttdi2024 = { USA: 5.24, ESP: 5.18, JPN: 5.09, FRA: 5.07, AUS: 5.00, DEU: 5.00, GBR: 4.96, CHN: 4.94, ITA: 4.90, CHE: 4.81, CAN: 4.81, PRT: 4.78 };
             if (ttdi2024[c.iso] !== undefined) return ttdi2024[c.iso];
@@ -3712,7 +3705,7 @@ function computeCountryIndicatorValue(c, indId) {
             if (c.owidEnergy && c.owidEnergy.gasProdTwh > 0) return +(c.owidEnergy.gasProdTwh * 0.0928).toFixed(1);
             return 0.0;
         }
-        case "electricity_access_pct": return +(Math.max(22.0, Math.min(100.0, hdi * 120.0 - 12.0))).toFixed(1);
+        case "electricity_access_pct": return null;
         case "energy_intensity_level": return c.energyInt;
         case "energy_transition_index": {
             const eti2024 = { SWE: 78.4, DNK: 75.2, FIN: 74.5, CHE: 73.4, FRA: 71.1, NOR: 70.2, ISL: 69.1, AUT: 68.7, EST: 68.1, NLD: 67.4 };
@@ -3808,7 +3801,7 @@ function computeCountryIndicatorValue(c, indId) {
             return Math.round(Math.max(180, Math.min(12000, gdp * 12 + 300)));
         }
         case "large_dams_count": return Math.round(Math.max(1, Math.min(24000, (area / 8000) + (gdp * 0.6))));
-        case "mobile_cell_towers": return +(Math.max(4.0, Math.min(45.0, 8.0 + (hdi * 26.0) + (c.hash % 9)))).toFixed(1);
+        case "mobile_cell_towers": return null;
         case "power_grid_reliability": return +(Math.max(25.0, Math.min(100.0, hdi * 120.0 - 14.0 + (c.hash % 5) * 0.4))).toFixed(1);
         case "piped_water_coverage": return +(Math.max(42.0, Math.min(99.9, hdi * 108.0 + (c.hash % 4) * 0.3))).toFixed(1);
         case "fixed_broadband_infra": return computeCountryIndicatorValue(c, "fixed_broadband_per_100");
@@ -3833,9 +3826,9 @@ function computeCountryIndicatorValue(c, indId) {
         case "flood_risk_population_pct": return +(Math.max(3.0, Math.min(38.0, 8.0 + (c.iso === "BGD" || c.iso === "NLD" || c.iso === "VNM" ? 24.0 : (c.hash % 12))))).toFixed(1);
         case "tropical_cyclones_frequency": return Math.round(Math.max(0, Math.min(28, (Math.abs(lat) < 30 && Math.abs(lat) > 8 ? 8 : 0))));
         case "extreme_weather_events": return Math.round(Math.max(1, Math.min(35, (area / 300_000) + (pop / 30_000_000))));
-        case "sea_level_rise_mm_yr": return +(Math.max(1.8, Math.min(6.5, 3.4 + (lat < 15 ? 1.1 : 0.0)))).toFixed(2);
-        case "glacier_mass_balance_mwe": return +(-Math.max(0.2, Math.min(2.2, 0.6 + (hdi * 0.5)))).toFixed(2);
-        case "sea_ice_extent_sqkm": return Math.round(Math.max(0, Math.abs(lat) > 60 ? 450 : 0));
+        case "sea_level_rise_mm_yr": return null;
+        case "glacier_mass_balance_mwe": return null;
+        case "sea_ice_extent_sqkm": return null;
         case "total_ghg_emissions_mt": {
             if (c.owidCo2 && c.owidCo2.totalGhg > 0) return +(c.owidCo2.totalGhg).toFixed(1);
             if (c.owidCo2 && c.owidCo2.co2 > 0) return +(c.owidCo2.co2 * 1.25).toFixed(1);
@@ -3857,7 +3850,7 @@ function computeCountryIndicatorValue(c, indId) {
             return +(pop * 0.46 / 1_000_000).toFixed(2);
         }
         case "employment_to_pop_ratio": return +(Math.max(38.0, Math.min(78.0, 56.0 + (hdi * 12.0)))).toFixed(1);
-        case "youth_unemployment_rate": return +(Math.max(4.5, Math.min(58.0, computeCountryIndicatorValue(c, "unemployment_rate") * 2.2))).toFixed(1);
+        case "youth_unemployment_rate": return null;
         case "monthly_minimum_wage_usd": {
             const minWage = { LUX: 2790, AUS: 2490, NZL: 2340, IRL: 2310, NLD: 2290, GBR: 2280, DEU: 2210, BEL: 2190, FRA: 1910, CAN: 2150, USA: 1257, JPN: 1220, KOR: 1520, ESP: 1420, POL: 1080, CHN: 370, BRA: 260, IND: 110 };
             if (minWage[c.iso] !== undefined) return minWage[c.iso];
@@ -3907,7 +3900,7 @@ function computeCountryIndicatorValue(c, indId) {
             if (obs[c.iso] !== undefined) return obs[c.iso];
             return Math.round(Math.max(0, Math.min(4, gdp * 0.002)));
         }
-        case "biotech_patents_share": return +(Math.max(1.5, Math.min(18.0, 3.0 + (hdi * 12.0)))).toFixed(1);
+        case "biotech_patents_share": return null;
         case "clinical_trials_count": return Math.round(Math.max(2, gdp * 8 + (pop / 200_000)));
         case "high_energy_physics_pubs": return Math.round(Math.max(1, gdp * 2.2));
         case "engineering_graduates_pct": return +(Math.max(8.0, Math.min(38.0, 12.0 + (hdi * 15.0) + (c.hash % 8)))).toFixed(1);

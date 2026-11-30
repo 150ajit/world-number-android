@@ -896,8 +896,8 @@ object DefaultIndicators {
             sourceName = "UN Statistics Division / CIA Factbook"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "geo_capitals",
+            categoryId = "geography",
+            subcategoryId = "geo_continents_regions",
             indicatorId = "capital_population",
             name = "Capital City Population",
             unit = "residents",
@@ -905,8 +905,8 @@ object DefaultIndicators {
             sourceName = "UN DESA Urban Prospects 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "geo_land_area",
+            categoryId = "geography",
+            subcategoryId = "geo_country_area",
             indicatorId = "land_area_sqmi",
             name = "Total Land Area (Sq Miles)",
             unit = "sq miles",
@@ -914,8 +914,8 @@ object DefaultIndicators {
             sourceName = "UN Statistics Division"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "geo_water_area",
+            categoryId = "geography",
+            subcategoryId = "geo_coordinates",
             indicatorId = "water_area_pct",
             name = "Inland Water Area Share",
             unit = "% surface area",
@@ -923,8 +923,8 @@ object DefaultIndicators {
             sourceName = "FAO / CIA World Factbook"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "geo_coastlines",
+            categoryId = "geography",
+            subcategoryId = "geo_time_zones",
             indicatorId = "coastline_length",
             name = "Coastline Length",
             unit = "km",
@@ -986,8 +986,8 @@ object DefaultIndicators {
             sourceName = "UNCCD / FAO World Soil Resources"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "geo_forest_geography",
+            categoryId = "geography",
+            subcategoryId = "geo_natural_wonders",
             indicatorId = "forest_area_total_km2",
             name = "Total Forested Land Area",
             unit = "km²",
@@ -1004,8 +1004,8 @@ object DefaultIndicators {
             sourceName = "Flanders Marine Institute / UNCLOS"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "geo_geographic_extremes",
+            categoryId = "geography",
+            subcategoryId = "geo_earth_structure",
             indicatorId = "mean_elevation_m",
             name = "Mean Terrain Elevation",
             unit = "meters",
@@ -1013,8 +1013,8 @@ object DefaultIndicators {
             sourceName = "NOAA NCEI ETOPO Global Relief Model"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "tour_international_arrivals",
+            categoryId = "tourism",
+            subcategoryId = "tour_tourist_arrivals",
             indicatorId = "tourist_arrivals",
             name = "International Tourist Arrivals",
             unit = "Million tourists",
@@ -1022,8 +1022,8 @@ object DefaultIndicators {
             sourceName = "UN Tourism (UNWTO World Tourism Barometer 2024)"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "tour_tourism_receipts",
+            categoryId = "tourism",
+            subcategoryId = "tour_tourism_revenue",
             indicatorId = "tourism_receipts",
             name = "International Tourism Receipts",
             unit = "Billion USD",
@@ -1031,17 +1031,17 @@ object DefaultIndicators {
             sourceName = "UN Tourism / World Bank 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "tour_outbound_tourism",
-            indicatorId = "outbound_tourism_spend",
-            name = "Outbound International Tourism Spending",
-            unit = "Billion USD",
+            categoryId = "tourism",
+            subcategoryId = "tour_cruise_tourism",
+            indicatorId = "cruise_passengers",
+            name = "Cruise Ship Passengers",
+            unit = "thousand passengers",
             sortDirection = "DESC",
             sourceName = "UN Tourism (UNWTO 2024)"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "tour_popular_destinations",
+            categoryId = "tourism",
+            subcategoryId = "tour_most_visited_countries",
             indicatorId = "tourist_intensity",
             name = "Tourism Intensity Ratio",
             unit = "arrivals / resident",
@@ -1052,14 +1052,14 @@ object DefaultIndicators {
             categoryId = "tourism",
             subcategoryId = "tour_hotels_accommodation",
             indicatorId = "hotel_rooms_count",
-            name = "Commercial Hotel Bed-Places",
+            name = "Commercial Hotel Rooms",
             unit = "thousand rooms",
             sortDirection = "DESC",
             sourceName = "UN Tourism / STR Global"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "tour_airlines_airports",
+            categoryId = "tourism",
+            subcategoryId = "tour_airports",
             indicatorId = "air_passengers_carried",
             name = "Air Transport Passengers Carried",
             unit = "Million passengers",
@@ -1067,8 +1067,8 @@ object DefaultIndicators {
             sourceName = "ICAO / World Bank 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "tour_heritage_sites",
+            categoryId = "tourism",
+            subcategoryId = "tour_unesco_sites",
             indicatorId = "unesco_world_heritage",
             name = "UNESCO World Heritage Properties",
             unit = "sites count",
@@ -1076,8 +1076,8 @@ object DefaultIndicators {
             sourceName = "UNESCO World Heritage Centre 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "tour_nature_tourism",
+            categoryId = "tourism",
+            subcategoryId = "tour_natural_destinations",
             indicatorId = "ecotourism_sites_count",
             name = "Designated Biosphere & Ecotourism Reserves",
             unit = "reserves count",
@@ -1085,8 +1085,8 @@ object DefaultIndicators {
             sourceName = "UNESCO MAB Programme / UNEP"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "tour_cultural_tourism",
+            categoryId = "tourism",
+            subcategoryId = "tour_popular_cities",
             indicatorId = "museum_visits_annual",
             name = "Annual Museum & Heritage Attendances",
             unit = "Million visits",
@@ -1103,8 +1103,8 @@ object DefaultIndicators {
             sourceName = "World Travel & Tourism Council (WTTC 2024)"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "tour_travel_competitiveness",
+            categoryId = "tourism",
+            subcategoryId = "tour_travel_costs",
             indicatorId = "travel_tourism_dev_idx",
             name = "Travel & Tourism Development Index",
             unit = "score (1-7)",
@@ -1112,8 +1112,8 @@ object DefaultIndicators {
             sourceName = "World Economic Forum (WEF TTDI 2024)"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "tour_visa_travel",
+            categoryId = "tourism",
+            subcategoryId = "tour_visa_access",
             indicatorId = "visa_free_access_destinations",
             name = "Visa-Free Destinations Accessible",
             unit = "destinations",
@@ -1139,8 +1139,8 @@ object DefaultIndicators {
             sourceName = "IEA World Energy Balances 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "energy_electricity_gen",
+            categoryId = "energy",
+            subcategoryId = "energy_electricity_generation",
             indicatorId = "electricity_generation",
             name = "Gross Electricity Generation",
             unit = "TWh",
@@ -1175,8 +1175,8 @@ object DefaultIndicators {
             sourceName = "Ember / Global Wind Energy Council 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "energy_hydro",
+            categoryId = "energy",
+            subcategoryId = "energy_hydropower",
             indicatorId = "hydro_generation_twh",
             name = "Hydroelectric Generation",
             unit = "TWh",
@@ -1220,8 +1220,8 @@ object DefaultIndicators {
             sourceName = "IEA / Cedigaz 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "energy_access",
+            categoryId = "energy",
+            subcategoryId = "energy_electricity_access",
             indicatorId = "electricity_access_pct",
             name = "Electricity Access Rate",
             unit = "% of population",
@@ -1229,8 +1229,8 @@ object DefaultIndicators {
             sourceName = "World Bank Tracking SDG 7 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "energy_efficiency",
+            categoryId = "energy",
+            subcategoryId = "energy_energy_efficiency",
             indicatorId = "energy_intensity_level",
             name = "Energy Intensity of Economy",
             unit = "MJ / $2017 PPP GDP",
@@ -1238,8 +1238,8 @@ object DefaultIndicators {
             sourceName = "IEA / World Bank 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "energy_grid",
+            categoryId = "energy",
+            subcategoryId = "energy_electricity_prices",
             indicatorId = "clean_power_share",
             name = "Low-Carbon Clean Power Share",
             unit = "% of total power",
@@ -1247,8 +1247,8 @@ object DefaultIndicators {
             sourceName = "Ember Global Electricity Review 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "energy_transition",
+            categoryId = "energy",
+            subcategoryId = "energy_energy_trade",
             indicatorId = "energy_transition_index",
             name = "Energy Transition Index (ETI)",
             unit = "score (0-100)",
@@ -1265,8 +1265,8 @@ object DefaultIndicators {
             sourceName = "FAO FAOSTAT 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "agri_cereals",
+            categoryId = "agriculture",
+            subcategoryId = "agri_food_production",
             indicatorId = "cereal_yield",
             name = "Cereal Yield",
             unit = "kg / hectare",
@@ -1310,8 +1310,8 @@ object DefaultIndicators {
             sourceName = "FAO AQUASTAT 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "agri_organic",
+            categoryId = "agriculture",
+            subcategoryId = "agri_organic_farming",
             indicatorId = "organic_share_pct",
             name = "Certified Organic Farmland Share",
             unit = "% of agricultural land",
@@ -1337,8 +1337,8 @@ object DefaultIndicators {
             sourceName = "FAO Food Price Index / World Bank"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "agri_fertilizers",
+            categoryId = "agriculture",
+            subcategoryId = "agri_fertilisers",
             indicatorId = "fertilizer_consumption",
             name = "Fertilizer Consumption Rate",
             unit = "kg / ha arable land",
@@ -1346,8 +1346,8 @@ object DefaultIndicators {
             sourceName = "FAO FAOSTAT 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "agri_pesticides",
+            categoryId = "agriculture",
+            subcategoryId = "agri_farm_productivity",
             indicatorId = "pesticide_use_per_ha",
             name = "Pesticide Application Rate",
             unit = "kg / hectare",
@@ -1355,8 +1355,8 @@ object DefaultIndicators {
             sourceName = "FAO FAOSTAT 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "agri_machinery",
+            categoryId = "agriculture",
+            subcategoryId = "agri_agricultural_employment",
             indicatorId = "tractors_per_100sqkm",
             name = "Agricultural Mechanization Density",
             unit = "tractors / 100 km² arable",
@@ -1364,8 +1364,8 @@ object DefaultIndicators {
             sourceName = "FAO FAOSTAT"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "agri_trade",
+            categoryId = "agriculture",
+            subcategoryId = "agri_agricultural_exports",
             indicatorId = "agri_exports_usd",
             name = "Agricultural Product Exports",
             unit = "Billion USD",
@@ -1373,8 +1373,8 @@ object DefaultIndicators {
             sourceName = "WTO / FAOSTAT 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "agri_food_waste",
+            categoryId = "agriculture",
+            subcategoryId = "agri_food_loss_waste",
             indicatorId = "food_waste_per_capita",
             name = "Household Food Waste Per Capita",
             unit = "kg / person / year",
@@ -1382,8 +1382,8 @@ object DefaultIndicators {
             sourceName = "UNEP Food Waste Index 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "pol_govt_systems",
+            categoryId = "politics",
+            subcategoryId = "pol_political_systems",
             indicatorId = "democracy_score",
             name = "Electoral Democracy Rating",
             unit = "score (0-10)",
@@ -1391,8 +1391,8 @@ object DefaultIndicators {
             sourceName = "EIU Democracy Index 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "pol_heads_state",
+            categoryId = "politics",
+            subcategoryId = "pol_heads_of_state",
             indicatorId = "political_stability_idx",
             name = "Political Stability & Absence of Violence",
             unit = "score (-2.5 to 2.5)",
@@ -1427,8 +1427,8 @@ object DefaultIndicators {
             sourceName = "V-Dem Institute 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "pol_constitutions",
+            categoryId = "politics",
+            subcategoryId = "pol_government_structure",
             indicatorId = "constitutional_age_years",
             name = "Current Constitution Lifespan",
             unit = "years in effect",
@@ -1436,8 +1436,8 @@ object DefaultIndicators {
             sourceName = "Comparative Constitutions Project (CCP)"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "pol_democracy_indices",
+            categoryId = "politics",
+            subcategoryId = "pol_heads_of_government",
             indicatorId = "pol_democracy_score",
             name = "Democracy Index Score",
             unit = "score (0-10)",
@@ -1463,8 +1463,8 @@ object DefaultIndicators {
             sourceName = "Transparency International 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "pol_human_rights",
+            categoryId = "politics",
+            subcategoryId = "pol_women_in_government",
             indicatorId = "human_rights_score",
             name = "Physical Integrity Rights Score",
             unit = "score (0-1)",
@@ -1472,8 +1472,8 @@ object DefaultIndicators {
             sourceName = "Human Rights Protection Scores / V-Dem"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "pol_civil_liberties",
+            categoryId = "politics",
+            subcategoryId = "pol_public_services",
             indicatorId = "civil_liberties_score",
             name = "Civil Liberties Index",
             unit = "score (0-60)",
@@ -1481,8 +1481,8 @@ object DefaultIndicators {
             sourceName = "Freedom House (Freedom in the World 2024)"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "pol_intl_organizations",
+            categoryId = "politics",
+            subcategoryId = "pol_international_memberships",
             indicatorId = "un_treaties_ratified",
             name = "Multilateral UN Treaties Ratified",
             unit = "treaties count",
@@ -1490,8 +1490,8 @@ object DefaultIndicators {
             sourceName = "United Nations Treaty Collection (UNTC 2024)"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "pol_diplomacy",
+            categoryId = "politics",
+            subcategoryId = "pol_administrative_divisions",
             indicatorId = "diplomatic_missions_abroad",
             name = "Global Diplomatic Network Size",
             unit = "missions count",
@@ -1499,8 +1499,8 @@ object DefaultIndicators {
             sourceName = "Lowy Institute Global Diplomacy Index 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "pol_conflicts_peace",
+            categoryId = "politics",
+            subcategoryId = "pol_treaties_agreements",
             indicatorId = "pol_peace_index",
             name = "Global Peace Index Score",
             unit = "score (1-5)",
@@ -1535,8 +1535,8 @@ object DefaultIndicators {
             sourceName = "ICAO / CIA World Factbook 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "infra_ports",
+            categoryId = "infrastructure",
+            subcategoryId = "infra_seaports",
             indicatorId = "port_traffic_teu",
             name = "Container Port Throughput",
             unit = "Million TEU",
@@ -1553,8 +1553,8 @@ object DefaultIndicators {
             sourceName = "International Bridge Engineering Registry"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "infra_dams",
+            categoryId = "infrastructure",
+            subcategoryId = "infra_highways",
             indicatorId = "large_dams_count",
             name = "Registered Large Dams",
             unit = "dams count",
@@ -1562,8 +1562,8 @@ object DefaultIndicators {
             sourceName = "International Commission on Large Dams (ICOLD)"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "infra_electricity_grid",
+            categoryId = "infrastructure",
+            subcategoryId = "infra_electricity_infra",
             indicatorId = "power_grid_reliability",
             name = "Electrification Rate",
             unit = "% population",
@@ -1571,8 +1571,8 @@ object DefaultIndicators {
             sourceName = "World Bank SE4ALL 2024"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "infra_telecom_infra",
+            categoryId = "infrastructure",
+            subcategoryId = "infra_public_transport",
             indicatorId = "mobile_cell_towers",
             name = "Mobile Base Station Density",
             unit = "towers / 10k people",
@@ -1634,8 +1634,8 @@ object DefaultIndicators {
             sourceName = "OECD Affordable Housing Database / UN-Habitat"
         ),
         CategoryIndicatorEntity(
-            categoryId = "global_indices",
-            subcategoryId = "infra_transport_infra",
+            categoryId = "infrastructure",
+            subcategoryId = "infra_high_speed_rail",
             indicatorId = "transport_infrastructure_inv",
             name = "Transport Infrastructure Investment",
             unit = "% of GDP",
